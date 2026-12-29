@@ -6,6 +6,22 @@ import (
 	"strings"
 )
 
+// ParseDomain follows V2Fly syntax: only full: limits a rule to one hostname.
+func ParseDomain(descriptor string) *Rule {
+	kind, domain, found := strings.Cut(descriptor, ":")
+	if !found {
+		return &Rule{Type: Suffix, Payload: descriptor}
+	}
+	switch kind {
+	case "domain":
+		return &Rule{Type: Suffix, Payload: domain}
+	case "full":
+		return &Rule{Type: Full, Payload: domain}
+	default:
+		return nil
+	}
+}
+
 func ParseFile(file string) (*Ruleset, error) {
 	content, err := os.ReadFile(file)
 	if err != nil {
@@ -25,24 +41,14 @@ func ParseFile(file string) (*Ruleset, error) {
 			continue
 		}
 
-		rule := &Rule{}
-
 		descriptor := fields[0]
-
-		switch {
-		case !strings.Contains(descriptor, ":"):
-			rule.Type = Suffix
-			rule.Payload = descriptor
-		case strings.HasPrefix(descriptor, "include:"):
-			rule.Type = Include
-			rule.Payload = descriptor[len("include:"):]
-		case strings.HasPrefix(descriptor, "full:"):
-			rule.Type = Full
-			rule.Payload = descriptor[len("full:"):]
-		case strings.HasPrefix(descriptor, "domain:"):
-			rule.Type = Full
-			rule.Payload = descriptor[len("domain:"):]
-		default:
+		var rule *Rule
+		if strings.HasPrefix(descriptor, "include:") {
+			rule = &Rule{Type: Include, Payload: descriptor[len("include:"):]}
+		} else {
+			rule = ParseDomain(descriptor)
+		}
+		if rule == nil {
 			println("Unsupported rule: " + line)
 			continue
 		}

@@ -4,7 +4,10 @@ import (
 	"fmt"
 	"io"
 	"net/http"
+	"net/netip"
 	"strings"
+
+	"github.com/kr328/V2rayDomains2Clash/rule"
 )
 
 type Raw struct {
@@ -46,6 +49,28 @@ var raws = []*Raw{
 	},
 }
 
+func (r *Raw) formatRule(line string) string {
+	if r.Behavior == "domain" {
+		fields := strings.Fields(line)
+		if len(fields) == 0 {
+			return ""
+		}
+		domain := rule.ParseDomain(fields[0])
+		if domain == nil || domain.Payload == "" {
+			return ""
+		}
+		if domain.Type == rule.Full {
+			return "DOMAIN," + domain.Payload
+		}
+		return "DOMAIN-SUFFIX," + domain.Payload
+	}
+
+	if prefix, err := netip.ParsePrefix(line); err == nil && prefix.Addr().Is6() {
+		return "IP-CIDR6," + line
+	}
+	return "IP-CIDR," + line
+}
+
 func LoadRawSources() ([]*RuleSet, error) {
 	var result []*RuleSet
 
@@ -72,11 +97,9 @@ func LoadRawSources() ([]*RuleSet, error) {
 				continue
 			}
 
-// 			rules = append(rules, line)                             // List
-// 			rules = append(rules, line)                             // Clash
-			rules = append(rules, "IP-CIDR," + line)                // Loon
-// 			rules = append(rules, "ip-cidr, " + line + ", direct")  // Quantumult X
-// 			rules = append(rules, "IP-CIDR," + line)                // Surge
+			if formatted := raw.formatRule(line); formatted != "" {
+				rules = append(rules, formatted)
+			}
 		}
 
 		_ = resp.Body.Close()

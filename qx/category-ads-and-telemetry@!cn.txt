@@ -88,7 +88,9 @@ host-suffix, c.mi.com, proxy
 host-suffix, ca-east-201.myhuaweicloud.com, proxy
 host-suffix, ca.file.myqcloud.com, proxy
 host-suffix, capcut.com, proxy
+host-suffix, capcutapi.com, proxy
 host-suffix, capcutcdn-us.com, proxy
+host-suffix, capcutstatic.com, proxy
 host-suffix, cici.com, proxy
 host-suffix, ciciai.com, proxy
 host-suffix, ciciaicdn.com, proxy

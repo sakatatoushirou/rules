@@ -842,7 +842,9 @@
 .callhulu.com
 .capcut.cn
 .capcut.com
+.capcutapi.com
 .capcutcdn-us.com
+.capcutstatic.com
 .card.io
 .cash2.com
 .cashify.com
@@ -1315,6 +1317,7 @@
 .dothework.cn
 .doubao-dev.com
 .doubao.com
+.doubao.link
 .doubaoapps.com
 .doubaocdn.com
 .doubo03.com
@@ -3541,6 +3544,7 @@
 .starlakelab.com
 .starott.com
 .starplus.com
+.starrails.com
 .start.com
 .starwars.com
 .starwarsgalacticstarcruiser.com

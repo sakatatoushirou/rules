@@ -137,6 +137,7 @@ DOMAIN,dc1.ksn.kaspersky-labs.com
 DOMAIN,dd-cdn.origin-apple.com.akadns.net
 DOMAIN,dejavu.apple.com
 DOMAIN,developer.microsoft.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,devimages-cdn.apple.com
 DOMAIN,devstreaming-cdn.apple.com
 DOMAIN,dg-meta.video.google.com
@@ -1148,6 +1149,11 @@ DOMAIN-SUFFIX,allawntech.com
 DOMAIN-SUFFIX,allday.work
 DOMAIN-SUFFIX,allhistory.com
 DOMAIN-SUFFIX,alloyteam.com
+DOMAIN-SUFFIX,allsaints.group
+DOMAIN-SUFFIX,allsaints.site
+DOMAIN-SUFFIX,allsaints.tv
+DOMAIN-SUFFIX,allsaintsm.com
+DOMAIN-SUFFIX,allsaintsmusic.com
 DOMAIN-SUFFIX,allwinnertech.com
 DOMAIN-SUFFIX,allyes.com
 DOMAIN-SUFFIX,alookweb.com
@@ -1295,6 +1301,9 @@ DOMAIN-SUFFIX,askdiandian.com
 DOMAIN-SUFFIX,asklib.com
 DOMAIN-SUFFIX,asklink.com
 DOMAIN-SUFFIX,asktug.com
+DOMAIN-SUFFIX,asofme.com
+DOMAIN-SUFFIX,asofone.com
+DOMAIN-SUFFIX,asofone.xyz
 DOMAIN-SUFFIX,assoc-amazon.cn
 DOMAIN-SUFFIX,astral-vector.com
 DOMAIN-SUFFIX,asus.com.cn
@@ -2629,6 +2638,7 @@ DOMAIN-SUFFIX,douban.fm
 DOMAIN-SUFFIX,doubanio.com
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doubo03.com
@@ -4154,6 +4164,7 @@ DOMAIN-SUFFIX,kcbebank.com
 DOMAIN-SUFFIX,kcdnvip.com
 DOMAIN-SUFFIX,kcttpa.com
 DOMAIN-SUFFIX,kd100.com
+DOMAIN-SUFFIX,kdgalaxy.com
 DOMAIN-SUFFIX,kdslife.com
 DOMAIN-SUFFIX,ke.com
 DOMAIN-SUFFIX,keboyunxiao.com
@@ -7221,6 +7232,7 @@ DOMAIN-SUFFIX,yinhang123.net
 DOMAIN-SUFFIX,yinxiang.com
 DOMAIN-SUFFIX,yinyuetai.com
 DOMAIN-SUFFIX,yinzhaowang.com
+DOMAIN-SUFFIX,yiqiaigc.com
 DOMAIN-SUFFIX,yiqianbao.com
 DOMAIN-SUFFIX,yiqifa.com
 DOMAIN-SUFFIX,yiqifa.org
@@ -7518,6 +7530,7 @@ DOMAIN-SUFFIX,zjjslawyer.com
 DOMAIN-SUFFIX,zjshulong.com
 DOMAIN-SUFFIX,zjstv.com
 DOMAIN-SUFFIX,zjxhedu.com
+DOMAIN-SUFFIX,zjxingyun.xin
 DOMAIN-SUFFIX,zjzs.net
 DOMAIN-SUFFIX,zjzsa.com
 DOMAIN-SUFFIX,zllinks.com

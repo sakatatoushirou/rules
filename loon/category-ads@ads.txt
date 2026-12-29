@@ -81,7 +81,6 @@ DOMAIN,clck.yandex.net
 DOMAIN,clck.yango.com
 DOMAIN,click.rustore.ru
 DOMAIN,disney.my.sentry.io
-DOMAIN,dt.dbankcloud.ru
 DOMAIN,error-tracking.megamarket.tech
 DOMAIN,google-analytics-suite.ozon.ru
 DOMAIN,informer.yandex.ru
@@ -102,6 +101,7 @@ DOMAIN,metrika.kontur.ru
 DOMAIN,new-adv.ozon.ru
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io
@@ -413,6 +413,7 @@ DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,drmcmm.baidu.com
+DOMAIN-SUFFIX,dt.dbankcloud.ru
 DOMAIN-SUFFIX,dualstack-logs.amap.com
 DOMAIN-SUFFIX,duiwai.baidu.com
 DOMAIN-SUFFIX,dup.baidustatic.com

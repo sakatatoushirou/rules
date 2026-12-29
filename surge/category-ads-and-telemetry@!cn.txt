@@ -74,7 +74,9 @@
 .ca-east-201.myhuaweicloud.com
 .ca.file.myqcloud.com
 .capcut.com
+.capcutapi.com
 .capcutcdn-us.com
+.capcutstatic.com
 .cici.com
 .ciciai.com
 .ciciaicdn.com

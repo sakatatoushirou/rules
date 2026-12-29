@@ -901,7 +901,9 @@ DOMAIN-SUFFIX,callersbane.com
 DOMAIN-SUFFIX,callhulu.com
 DOMAIN-SUFFIX,capcut.cn
 DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcutapi.com
 DOMAIN-SUFFIX,capcutcdn-us.com
+DOMAIN-SUFFIX,capcutstatic.com
 DOMAIN-SUFFIX,card.io
 DOMAIN-SUFFIX,cash2.com
 DOMAIN-SUFFIX,cashify.com
@@ -1374,6 +1376,7 @@ DOMAIN-SUFFIX,dot.pub
 DOMAIN-SUFFIX,dothework.cn
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doubo03.com
@@ -3600,6 +3603,7 @@ DOMAIN-SUFFIX,starbuckssummergame.com
 DOMAIN-SUFFIX,starlakelab.com
 DOMAIN-SUFFIX,starott.com
 DOMAIN-SUFFIX,starplus.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,start.com
 DOMAIN-SUFFIX,starwars.com
 DOMAIN-SUFFIX,starwarsgalacticstarcruiser.com

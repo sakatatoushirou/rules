@@ -1434,6 +1434,7 @@ zftksc.launches.appsflyersdk.com
 .alipay.hk
 .alipaymo.com
 .alive-project.com
+.alive.bar
 .aliveipc.com
 .aliveitsm.com
 .aliveprofiler.com
@@ -4811,7 +4812,9 @@ zftksc.launches.appsflyersdk.com
 .canva.com
 .canvastatus.com
 .capcut.com
+.capcutapi.com
 .capcutcdn-us.com
+.capcutstatic.com
 .capitalg.com
 .capitalgames.com
 .capitaliq.com
@@ -15017,6 +15020,7 @@ zftksc.launches.appsflyersdk.com
 .namethatporn.com
 .namethatpornad.com
 .nan-net.com
+.nano.org
 .nantobank.co.jp
 .naoconto.com
 .napiszex.com
@@ -17971,6 +17975,7 @@ zftksc.launches.appsflyersdk.com
 .regiongold.com
 .registerhulu.com
 .registeridm.com
+.regprivate.ru
 .reiporno.com
 .relateiq.com
 .remirepo.net
@@ -19680,6 +19685,7 @@ zftksc.launches.appsflyersdk.com
 .starott.com
 .starp2p.com
 .starplus.com
+.starrails.com
 .starship-ent.com
 .starsze.icu
 .start.com
@@ -19745,6 +19751,7 @@ zftksc.launches.appsflyersdk.com
 .steelbrick.com
 .steemit.com
 .steezylist.com
+.stel.com
 .stellasora.global
 .stellasora.jp
 .stepdaughter.love
@@ -21184,6 +21191,7 @@ zftksc.launches.appsflyersdk.com
 .usvimosquito.com
 .usvimosquitoproject.com
 .utdstc.com
+.utopia.cool
 .uug22.com
 .uug23.com
 .uug25.com
@@ -21222,6 +21230,7 @@ zftksc.launches.appsflyersdk.com
 .v0.dev
 .v2ex.co
 .v2ex.com
+.v2ex.pro
 .v2fly.org
 .v2ph.com
 .v2ray.com
@@ -23684,11 +23693,16 @@ zftksc.launches.appsflyersdk.com
 .youtube.co.id
 .youtube.co.il
 .youtube.co.in
+.youtube.co.it
 .youtube.co.jp
 .youtube.co.ke
 .youtube.co.kr
 .youtube.co.ma
+.youtube.co.me
+.youtube.co.ni
+.youtube.co.nl
 .youtube.co.nz
+.youtube.co.rs
 .youtube.co.th
 .youtube.co.tz
 .youtube.co.ug
@@ -23706,6 +23720,7 @@ zftksc.launches.appsflyersdk.com
 .youtube.com.br
 .youtube.com.by
 .youtube.com.co
+.youtube.com.cy
 .youtube.com.do
 .youtube.com.ec
 .youtube.com.ee
@@ -23719,6 +23734,7 @@ zftksc.launches.appsflyersdk.com
 .youtube.com.hr
 .youtube.com.jm
 .youtube.com.jo
+.youtube.com.kh
 .youtube.com.kw
 .youtube.com.lb
 .youtube.com.lv
@@ -23751,6 +23767,7 @@ zftksc.launches.appsflyersdk.com
 .youtube.cz
 .youtube.de
 .youtube.dk
+.youtube.ec
 .youtube.ee
 .youtube.es
 .youtube.fi
@@ -23759,8 +23776,10 @@ zftksc.launches.appsflyersdk.com
 .youtube.gr
 .youtube.gt
 .youtube.hk
+.youtube.hn
 .youtube.hr
 .youtube.hu
+.youtube.id
 .youtube.ie
 .youtube.in
 .youtube.iq
@@ -23771,6 +23790,7 @@ zftksc.launches.appsflyersdk.com
 .youtube.kr
 .youtube.kz
 .youtube.la
+.youtube.li
 .youtube.lk
 .youtube.lt
 .youtube.lu
@@ -23812,6 +23832,7 @@ zftksc.launches.appsflyersdk.com
 .youtube.ug
 .youtube.uy
 .youtube.vn
+.youtubebrandcast.com
 .youtubecisco.com
 .youtubeeducation.com
 .youtubefanfest.com
@@ -23824,6 +23845,8 @@ zftksc.launches.appsflyersdk.com
 .youtubego.in
 .youtubekids.com
 .youtubemobilesupport.com
+.youtubemusic.com
+.youtubetv.com
 .youwuss.com
 .youx.xxx
 .youyu.services

@@ -4,3 +4,4 @@
 
 payload:
   - "+.ads-twitter.com"
+  - "o30969.ingest.us.sentry.io"

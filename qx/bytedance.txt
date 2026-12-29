@@ -226,7 +226,9 @@ host-suffix, cache4ever.com, proxy
 host-suffix, cache666.com, proxy
 host-suffix, capcut.cn, proxy
 host-suffix, capcut.com, proxy
+host-suffix, capcutapi.com, proxy
 host-suffix, capcutcdn-us.com, proxy
+host-suffix, capcutstatic.com, proxy
 host-suffix, cdnbuild.com, proxy
 host-suffix, cdnbuild.net, proxy
 host-suffix, cdndns1.com, proxy
@@ -276,6 +278,7 @@ host-suffix, dongchedi.com, proxy
 host-suffix, dongchediapp.com, proxy
 host-suffix, doubao-dev.com, proxy
 host-suffix, doubao.com, proxy
+host-suffix, doubao.link, proxy
 host-suffix, doubaoapps.com, proxy
 host-suffix, doubaocdn.com, proxy
 host-suffix, doubo03.com, proxy

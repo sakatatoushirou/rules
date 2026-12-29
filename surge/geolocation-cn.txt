@@ -749,6 +749,12 @@
 .allflow.cn
 .allhistory.com
 .alloyteam.com
+.allsaints.group
+.allsaints.site
+.allsaints.tv
+.allsaintsapp.cn
+.allsaintsm.com
+.allsaintsmusic.com
 .allwinnertech.com
 .allyes.com
 .alookweb.com
@@ -867,6 +873,11 @@
 .asklink.com
 .asktug.com
 .asmlink.cn
+.asofme.cn
+.asofme.com
+.asofone.cn
+.asofone.com
+.asofone.xyz
 .astral-vector.com
 .atatech.org
 .atianqi.com
@@ -1427,7 +1438,9 @@
 .caoliao.net
 .capcut.cn
 .capcut.com
+.capcutapi.com
 .capcutcdn-us.com
+.capcutstatic.com
 .capitalonline.net
 .cardbaobao.com
 .carnoc.com
@@ -2555,6 +2568,7 @@
 .doubanio.com
 .doubao-dev.com
 .doubao.com
+.doubao.link
 .doubaoapps.com
 .doubaocdn.com
 .doubo03.com
@@ -4428,6 +4442,7 @@
 .kcdnvip.com
 .kcttpa.com
 .kd100.com
+.kdgalaxy.com
 .kdocs.cn
 .kdslife.com
 .ke.com
@@ -8037,6 +8052,7 @@
 .yinxiang.com
 .yinyuetai.com
 .yinzhaowang.com
+.yiqiaigc.com
 .yiqianbao.com
 .yiqifa.com
 .yiqifa.org
@@ -8409,6 +8425,7 @@
 .zjshulong.com
 .zjstv.com
 .zjxhedu.com
+.zjxingyun.xin
 .zjytxd.cn
 .zjytxp.cn
 .zjzs.net

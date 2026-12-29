@@ -427,7 +427,6 @@ DOMAIN,cdn-ws.content.steamchina.com
 DOMAIN,cloudflare.epicgamescdn.com
 DOMAIN,content.cdp.bethesda.net
 DOMAIN,dl.delivery.mp.microsoft.com
-DOMAIN,dl.playstation.net
 DOMAIN,dl.steam.clngaa.com
 DOMAIN,download.cdp.bethesda.net
 DOMAIN,download.epicgames.com
@@ -490,4 +489,5 @@ DOMAIN,wildrift.secure.dyn.riotcdn.net
 DOMAIN,xvcf1.xboxlive.com
 DOMAIN,xvcf2.xboxlive.com
 DOMAIN,xz.pphimalayanrt.com
+DOMAIN-SUFFIX,dl.playstation.net
 DOMAIN-SUFFIX,egdownload.fastly-edge.com

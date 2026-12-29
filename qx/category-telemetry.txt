@@ -901,7 +901,9 @@ host-suffix, callersbane.com, proxy
 host-suffix, callhulu.com, proxy
 host-suffix, capcut.cn, proxy
 host-suffix, capcut.com, proxy
+host-suffix, capcutapi.com, proxy
 host-suffix, capcutcdn-us.com, proxy
+host-suffix, capcutstatic.com, proxy
 host-suffix, card.io, proxy
 host-suffix, cash2.com, proxy
 host-suffix, cashify.com, proxy
@@ -1374,6 +1376,7 @@ host-suffix, dot.pub, proxy
 host-suffix, dothework.cn, proxy
 host-suffix, doubao-dev.com, proxy
 host-suffix, doubao.com, proxy
+host-suffix, doubao.link, proxy
 host-suffix, doubaoapps.com, proxy
 host-suffix, doubaocdn.com, proxy
 host-suffix, doubo03.com, proxy
@@ -3600,6 +3603,7 @@ host-suffix, starbuckssummergame.com, proxy
 host-suffix, starlakelab.com, proxy
 host-suffix, starott.com, proxy
 host-suffix, starplus.com, proxy
+host-suffix, starrails.com, proxy
 host-suffix, start.com, proxy
 host-suffix, starwars.com, proxy
 host-suffix, starwarsgalacticstarcruiser.com, proxy

@@ -137,6 +137,7 @@ dc1.ksn.kaspersky-labs.com
 dd-cdn.origin-apple.com.akadns.net
 dejavu.apple.com
 developer.microsoft.com
+device-config.pcms.apple.com
 devimages-cdn.apple.com
 devstreaming-cdn.apple.com
 dg-meta.video.google.com
@@ -1148,6 +1149,11 @@ xz.pphimalayanrt.com
 .allday.work
 .allhistory.com
 .alloyteam.com
+.allsaints.group
+.allsaints.site
+.allsaints.tv
+.allsaintsm.com
+.allsaintsmusic.com
 .allwinnertech.com
 .allyes.com
 .alookweb.com
@@ -1295,6 +1301,9 @@ xz.pphimalayanrt.com
 .asklib.com
 .asklink.com
 .asktug.com
+.asofme.com
+.asofone.com
+.asofone.xyz
 .assoc-amazon.cn
 .astral-vector.com
 .asus.com.cn
@@ -2629,6 +2638,7 @@ xz.pphimalayanrt.com
 .doubanio.com
 .doubao-dev.com
 .doubao.com
+.doubao.link
 .doubaoapps.com
 .doubaocdn.com
 .doubo03.com
@@ -4154,6 +4164,7 @@ xz.pphimalayanrt.com
 .kcdnvip.com
 .kcttpa.com
 .kd100.com
+.kdgalaxy.com
 .kdslife.com
 .ke.com
 .keboyunxiao.com
@@ -7221,6 +7232,7 @@ xz.pphimalayanrt.com
 .yinxiang.com
 .yinyuetai.com
 .yinzhaowang.com
+.yiqiaigc.com
 .yiqianbao.com
 .yiqifa.com
 .yiqifa.org
@@ -7518,6 +7530,7 @@ xz.pphimalayanrt.com
 .zjshulong.com
 .zjstv.com
 .zjxhedu.com
+.zjxingyun.xin
 .zjzs.net
 .zjzsa.com
 .zllinks.com

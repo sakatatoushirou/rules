@@ -4,6 +4,7 @@ host, e122475.dscg.akamaiedge.net, proxy
 host, fbcdn-a.akamaihd.net, proxy
 host, licdn.cn.cdn20.com, proxy
 host, linkedin.sc.omtrdc.net, proxy
+host, o30969.ingest.us.sentry.io, proxy
 host-suffix, 9ineverse.com, proxy
 host-suffix, aboutfacebook.com, proxy
 host-suffix, accessfacebookfromschool.com, proxy
@@ -15,6 +16,7 @@ host-suffix, acheterdesfollowersinstagram.com, proxy
 host-suffix, acheterfollowersinstagram.com, proxy
 host-suffix, ads-twitter.com, proxy
 host-suffix, advancediddetection.com, proxy
+host-suffix, alive.bar, proxy
 host-suffix, apiok.ru, proxy
 host-suffix, askfacebook.net, proxy
 host-suffix, askfacebook.org, proxy
@@ -559,6 +561,7 @@ host-suffix, twttr.net, proxy
 host-suffix, twvid.com, proxy
 host-suffix, userapi.com, proxy
 host-suffix, userapi.ru, proxy
+host-suffix, utopia.cool, proxy
 host-suffix, viewpointsfromfacebook.com, proxy
 host-suffix, vine.co, proxy
 host-suffix, vk-analytics.ru, proxy

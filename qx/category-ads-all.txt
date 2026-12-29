@@ -1961,7 +1961,9 @@ host-suffix, campuslondon.com, proxy
 host-suffix, canada-beatsbydre.com, proxy
 host-suffix, capcut.cn, proxy
 host-suffix, capcut.com, proxy
+host-suffix, capcutapi.com, proxy
 host-suffix, capcutcdn-us.com, proxy
+host-suffix, capcutstatic.com, proxy
 host-suffix, carbon.com, proxy
 host-suffix, careersatfb.com, proxy
 host-suffix, carekit.org, proxy
@@ -2729,6 +2731,7 @@ host-suffix, dothework.cn, proxy
 host-suffix, dotmac.de, proxy
 host-suffix, doubao-dev.com, proxy
 host-suffix, doubao.com, proxy
+host-suffix, doubao.link, proxy
 host-suffix, doubaoapps.com, proxy
 host-suffix, doubaocdn.com, proxy
 host-suffix, doubleclick-cn.net, proxy
@@ -6660,6 +6663,7 @@ host-suffix, starbuckssummergame.com, proxy
 host-suffix, starlakelab.com, proxy
 host-suffix, starott.com, proxy
 host-suffix, starplus.com, proxy
+host-suffix, starrails.com, proxy
 host-suffix, start.com, proxy
 host-suffix, starwars.com, proxy
 host-suffix, starwarsgalacticstarcruiser.com, proxy
@@ -8196,11 +8200,16 @@ host-suffix, youtube.co.hu, proxy
 host-suffix, youtube.co.id, proxy
 host-suffix, youtube.co.il, proxy
 host-suffix, youtube.co.in, proxy
+host-suffix, youtube.co.it, proxy
 host-suffix, youtube.co.jp, proxy
 host-suffix, youtube.co.ke, proxy
 host-suffix, youtube.co.kr, proxy
 host-suffix, youtube.co.ma, proxy
+host-suffix, youtube.co.me, proxy
+host-suffix, youtube.co.ni, proxy
+host-suffix, youtube.co.nl, proxy
 host-suffix, youtube.co.nz, proxy
+host-suffix, youtube.co.rs, proxy
 host-suffix, youtube.co.th, proxy
 host-suffix, youtube.co.tz, proxy
 host-suffix, youtube.co.ug, proxy
@@ -8218,6 +8227,7 @@ host-suffix, youtube.com.bo, proxy
 host-suffix, youtube.com.br, proxy
 host-suffix, youtube.com.by, proxy
 host-suffix, youtube.com.co, proxy
+host-suffix, youtube.com.cy, proxy
 host-suffix, youtube.com.do, proxy
 host-suffix, youtube.com.ec, proxy
 host-suffix, youtube.com.ee, proxy
@@ -8231,6 +8241,7 @@ host-suffix, youtube.com.hn, proxy
 host-suffix, youtube.com.hr, proxy
 host-suffix, youtube.com.jm, proxy
 host-suffix, youtube.com.jo, proxy
+host-suffix, youtube.com.kh, proxy
 host-suffix, youtube.com.kw, proxy
 host-suffix, youtube.com.lb, proxy
 host-suffix, youtube.com.lv, proxy
@@ -8263,6 +8274,7 @@ host-suffix, youtube.cr, proxy
 host-suffix, youtube.cz, proxy
 host-suffix, youtube.de, proxy
 host-suffix, youtube.dk, proxy
+host-suffix, youtube.ec, proxy
 host-suffix, youtube.ee, proxy
 host-suffix, youtube.es, proxy
 host-suffix, youtube.fi, proxy
@@ -8271,8 +8283,10 @@ host-suffix, youtube.ge, proxy
 host-suffix, youtube.gr, proxy
 host-suffix, youtube.gt, proxy
 host-suffix, youtube.hk, proxy
+host-suffix, youtube.hn, proxy
 host-suffix, youtube.hr, proxy
 host-suffix, youtube.hu, proxy
+host-suffix, youtube.id, proxy
 host-suffix, youtube.ie, proxy
 host-suffix, youtube.in, proxy
 host-suffix, youtube.iq, proxy
@@ -8283,6 +8297,7 @@ host-suffix, youtube.jp, proxy
 host-suffix, youtube.kr, proxy
 host-suffix, youtube.kz, proxy
 host-suffix, youtube.la, proxy
+host-suffix, youtube.li, proxy
 host-suffix, youtube.lk, proxy
 host-suffix, youtube.lt, proxy
 host-suffix, youtube.lu, proxy
@@ -8324,6 +8339,7 @@ host-suffix, youtube.ua, proxy
 host-suffix, youtube.ug, proxy
 host-suffix, youtube.uy, proxy
 host-suffix, youtube.vn, proxy
+host-suffix, youtubebrandcast.com, proxy
 host-suffix, youtubeeducation.com, proxy
 host-suffix, youtubefanfest.com, proxy
 host-suffix, youtubegaming.com, proxy
@@ -8335,6 +8351,8 @@ host-suffix, youtubego.id, proxy
 host-suffix, youtubego.in, proxy
 host-suffix, youtubekids.com, proxy
 host-suffix, youtubemobilesupport.com, proxy
+host-suffix, youtubemusic.com, proxy
+host-suffix, youtubetv.com, proxy
 host-suffix, yowhale.com, proxy
 host-suffix, yspapp.cn, proxy
 host-suffix, yst.com.cn, proxy

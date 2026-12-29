@@ -137,6 +137,7 @@ host, dc1.ksn.kaspersky-labs.com, direct
 host, dd-cdn.origin-apple.com.akadns.net, direct
 host, dejavu.apple.com, direct
 host, developer.microsoft.com, direct
+host, device-config.pcms.apple.com, direct
 host, devimages-cdn.apple.com, direct
 host, devstreaming-cdn.apple.com, direct
 host, dg-meta.video.google.com, direct
@@ -1148,6 +1149,11 @@ host-suffix, allawntech.com, direct
 host-suffix, allday.work, direct
 host-suffix, allhistory.com, direct
 host-suffix, alloyteam.com, direct
+host-suffix, allsaints.group, direct
+host-suffix, allsaints.site, direct
+host-suffix, allsaints.tv, direct
+host-suffix, allsaintsm.com, direct
+host-suffix, allsaintsmusic.com, direct
 host-suffix, allwinnertech.com, direct
 host-suffix, allyes.com, direct
 host-suffix, alookweb.com, direct
@@ -1295,6 +1301,9 @@ host-suffix, askdiandian.com, direct
 host-suffix, asklib.com, direct
 host-suffix, asklink.com, direct
 host-suffix, asktug.com, direct
+host-suffix, asofme.com, direct
+host-suffix, asofone.com, direct
+host-suffix, asofone.xyz, direct
 host-suffix, assoc-amazon.cn, direct
 host-suffix, astral-vector.com, direct
 host-suffix, asus.com.cn, direct
@@ -2629,6 +2638,7 @@ host-suffix, douban.fm, direct
 host-suffix, doubanio.com, direct
 host-suffix, doubao-dev.com, direct
 host-suffix, doubao.com, direct
+host-suffix, doubao.link, direct
 host-suffix, doubaoapps.com, direct
 host-suffix, doubaocdn.com, direct
 host-suffix, doubo03.com, direct
@@ -4154,6 +4164,7 @@ host-suffix, kcbebank.com, direct
 host-suffix, kcdnvip.com, direct
 host-suffix, kcttpa.com, direct
 host-suffix, kd100.com, direct
+host-suffix, kdgalaxy.com, direct
 host-suffix, kdslife.com, direct
 host-suffix, ke.com, direct
 host-suffix, keboyunxiao.com, direct
@@ -7221,6 +7232,7 @@ host-suffix, yinhang123.net, direct
 host-suffix, yinxiang.com, direct
 host-suffix, yinyuetai.com, direct
 host-suffix, yinzhaowang.com, direct
+host-suffix, yiqiaigc.com, direct
 host-suffix, yiqianbao.com, direct
 host-suffix, yiqifa.com, direct
 host-suffix, yiqifa.org, direct
@@ -7518,6 +7530,7 @@ host-suffix, zjjslawyer.com, direct
 host-suffix, zjshulong.com, direct
 host-suffix, zjstv.com, direct
 host-suffix, zjxhedu.com, direct
+host-suffix, zjxingyun.xin, direct
 host-suffix, zjzs.net, direct
 host-suffix, zjzsa.com, direct
 host-suffix, zllinks.com, direct

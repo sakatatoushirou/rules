@@ -29,6 +29,7 @@
 .notebooklm.google.com
 .opal.google
 .opal.google.com
+.stitch.google.com
 .stitch.withgoogle.com
 aicode.clients.google.com
 aicode.clients6.google.com
@@ -59,5 +60,6 @@ notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
 proactivebackend-pa.googleapis.com
 robinfrontend-pa.googleapis.com
+stitch.googleapis.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com

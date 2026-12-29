@@ -48,8 +48,6 @@ DOMAIN-SUFFIX,csto.com
 DOMAIN-SUFFIX,datasea.cn
 DOMAIN-SUFFIX,deepin.cn
 DOMAIN-SUFFIX,deepin.com
-DOMAIN-SUFFIX,deepin.io
-DOMAIN-SUFFIX,deepin.org
 DOMAIN-SUFFIX,deepin.org.cn
 DOMAIN-SUFFIX,dengguobi.com
 DOMAIN-SUFFIX,devui.design

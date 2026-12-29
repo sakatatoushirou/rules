@@ -95,9 +95,7 @@
 .aisee.tv
 .aixifan.com
 .aki-game.com
-.aki-game.net
 .aki-game2.com
-.aki-game2.net
 .ali213.net
 .aligames.com
 .aliwx.com.cn
@@ -165,7 +163,6 @@
 .bilibili.cn
 .bilibili.com
 .bilibili.net
-.bilibili.tv
 .bilibiligame.cn
 .bilibiligame.co
 .bilibiligame.net
@@ -183,7 +180,6 @@
 .biligame.net
 .biligo.com
 .biliimg.com
-.biliintl.com
 .bilivideo.cn
 .bilivideo.com
 .bilivideo.net
@@ -253,7 +249,6 @@
 .douyucdn2.cn
 .douyuscdn.com
 .douyutv.com
-.dreamcast.hk
 .dtstatic.com
 .duitang.com
 .duoduocdn.com
@@ -383,10 +378,6 @@
 .goto-game.org
 .gotolink.net
 .gouhuo.qq.com
-.gryphline.cn
-.gryphline.com
-.gryphline.com.cn
-.gryphline.net
 .gtgres.com
 .guoping123.com
 .gzlzfm.com
@@ -405,7 +396,6 @@
 .hero.com
 .heroesports.com
 .herogame.com
-.hg-cdn.com
 .hgto.cc
 .hifuntv.com
 .hitv.com
@@ -476,7 +466,6 @@
 .inke.cn
 .inkuai.com
 .inkwai.com
-.iq.com
 .iqiyi.com
 .iqiyipic.com
 .ishuqi.com
@@ -529,13 +518,10 @@
 .kujiang.com
 .kumiao.com
 .kurobbs.com
-.kurogame-service.com
 .kurogame.com
-.kurogame.net
 .kurogame.xyz
 .kurogames-ads.com
 .kurogames.com
-.kurogames.net
 .kuwo.cn
 .kuyin123.com
 .kuyinxiu.com
@@ -561,7 +547,6 @@
 .letv.com
 .letvcdn.com
 .letvimg.com
-.levelinfinite.com
 .leyuansu.com
 .lezi.com
 .lifexue.com
@@ -641,7 +626,6 @@
 .nextstudios.com
 .nextvid.net
 .nextworkshop.net
-.nikke-en.com
 .nikkigames.cn
 .nikkigames.com.cn
 .novelfm.com
@@ -739,7 +723,6 @@
 .singworld.net
 .skland.com
 .skland.net
-.skport.com
 .skydweller.cn
 .sl916.com
 .smgbb.cn
@@ -760,11 +743,9 @@
 .tapimg.net
 .taptap.cn
 .taptap.com
-.taptap.io
 .taptapdada.com
 .tcfmglobal.com
 .tencent-gcloud.com
-.tencentgames.com
 .tencentmusic.com
 .tencentstart.com
 .testplus.cn
@@ -814,7 +795,6 @@
 .wcbygame.com
 .we4399.com
 .webgame163.com
-.webnovel.com
 .wegame.com
 .wegame.com.cn
 .wegameplus.com
@@ -874,9 +854,7 @@
 .yokaverse.com
 .youba.com
 .youku.com
-.youku.tv
 .youkuhonor.com
-.youkuplay.com
 .youxibao.com
 .youxichaguan.com
 .youxiniao.com
@@ -921,5 +899,4 @@ p3-novel.byteimg.com
 p6-ad-sign.byteimg.com
 p6-novel.byteimg.com
 p9-ad-sign.byteimg.com
-upos-hz-mirrorakam.akamaized.net
 ykimg.alicdn.com

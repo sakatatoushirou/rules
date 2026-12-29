@@ -53,9 +53,7 @@
 .9xgame.com
 .abdf002.com
 .aki-game.com
-.aki-game.net
 .aki-game2.com
-.aki-game2.net
 .aligames.com
 .anticheatexpert.com
 .appeeres.com
@@ -112,10 +110,6 @@
 .goto-game.org
 .gotolink.net
 .gouhuo.qq.com
-.gryphline.cn
-.gryphline.com
-.gryphline.com.cn
-.gryphline.net
 .gtgres.com
 .guoping123.com
 .haohaowan.net
@@ -127,7 +121,6 @@
 .hero.com
 .heroesports.com
 .herogame.com
-.hg-cdn.com
 .hgto.cc
 .hkgcloudcs.com
 .huanle.com
@@ -148,18 +141,14 @@
 .juwan.com
 .ku25.com
 .kurobbs.com
-.kurogame-service.com
 .kurogame.com
-.kurogame.net
 .kurogame.xyz
 .kurogames-ads.com
 .kurogames.com
-.kurogames.net
 .labycore.cn
 .langrenclub.com
 .laohu.com
 .ledu.com
-.levelinfinite.com
 .leyuansu.com
 .lezi.com
 .lingxigames.com
@@ -196,7 +185,6 @@
 .nalrer.cn
 .nextstudios.com
 .nextworkshop.net
-.nikke-en.com
 .nikkigames.cn
 .nikkigames.com.cn
 .nzsiteres.com
@@ -235,7 +223,6 @@
 .shyxhy.com
 .skland.com
 .skland.net
-.skport.com
 .skydweller.cn
 .sl916.com
 .supercellcommunity.cn
@@ -247,11 +234,9 @@
 .tapimg.net
 .taptap.cn
 .taptap.com
-.taptap.io
 .taptapdada.com
 .tcfmglobal.com
 .tencent-gcloud.com
-.tencentgames.com
 .tencentstart.com
 .testplus.cn
 .texasholdemcup.cn

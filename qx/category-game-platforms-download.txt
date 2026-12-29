@@ -427,7 +427,6 @@ host, cdn-ws.content.steamchina.com, proxy
 host, cloudflare.epicgamescdn.com, proxy
 host, content.cdp.bethesda.net, proxy
 host, dl.delivery.mp.microsoft.com, proxy
-host, dl.playstation.net, proxy
 host, dl.steam.clngaa.com, proxy
 host, download.cdp.bethesda.net, proxy
 host, download.epicgames.com, proxy
@@ -490,4 +489,5 @@ host, wildrift.secure.dyn.riotcdn.net, proxy
 host, xvcf1.xboxlive.com, proxy
 host, xvcf2.xboxlive.com, proxy
 host, xz.pphimalayanrt.com, proxy
+host-suffix, dl.playstation.net, proxy
 host-suffix, egdownload.fastly-edge.com, proxy

@@ -55,9 +55,7 @@ DOMAIN-SUFFIX,9game.cn
 DOMAIN-SUFFIX,9xgame.com
 DOMAIN-SUFFIX,abdf002.com
 DOMAIN-SUFFIX,aki-game.com
-DOMAIN-SUFFIX,aki-game.net
 DOMAIN-SUFFIX,aki-game2.com
-DOMAIN-SUFFIX,aki-game2.net
 DOMAIN-SUFFIX,aligames.com
 DOMAIN-SUFFIX,anticheatexpert.com
 DOMAIN-SUFFIX,appeeres.com
@@ -114,10 +112,6 @@ DOMAIN-SUFFIX,goto-game.net.cn
 DOMAIN-SUFFIX,goto-game.org
 DOMAIN-SUFFIX,gotolink.net
 DOMAIN-SUFFIX,gouhuo.qq.com
-DOMAIN-SUFFIX,gryphline.cn
-DOMAIN-SUFFIX,gryphline.com
-DOMAIN-SUFFIX,gryphline.com.cn
-DOMAIN-SUFFIX,gryphline.net
 DOMAIN-SUFFIX,gtgres.com
 DOMAIN-SUFFIX,guoping123.com
 DOMAIN-SUFFIX,haohaowan.net
@@ -129,7 +123,6 @@ DOMAIN-SUFFIX,heavenlywind.cc
 DOMAIN-SUFFIX,hero.com
 DOMAIN-SUFFIX,heroesports.com
 DOMAIN-SUFFIX,herogame.com
-DOMAIN-SUFFIX,hg-cdn.com
 DOMAIN-SUFFIX,hgto.cc
 DOMAIN-SUFFIX,hkgcloudcs.com
 DOMAIN-SUFFIX,huanle.com
@@ -150,18 +143,14 @@ DOMAIN-SUFFIX,juequling.com
 DOMAIN-SUFFIX,juwan.com
 DOMAIN-SUFFIX,ku25.com
 DOMAIN-SUFFIX,kurobbs.com
-DOMAIN-SUFFIX,kurogame-service.com
 DOMAIN-SUFFIX,kurogame.com
-DOMAIN-SUFFIX,kurogame.net
 DOMAIN-SUFFIX,kurogame.xyz
 DOMAIN-SUFFIX,kurogames-ads.com
 DOMAIN-SUFFIX,kurogames.com
-DOMAIN-SUFFIX,kurogames.net
 DOMAIN-SUFFIX,labycore.cn
 DOMAIN-SUFFIX,langrenclub.com
 DOMAIN-SUFFIX,laohu.com
 DOMAIN-SUFFIX,ledu.com
-DOMAIN-SUFFIX,levelinfinite.com
 DOMAIN-SUFFIX,leyuansu.com
 DOMAIN-SUFFIX,lezi.com
 DOMAIN-SUFFIX,lingxigames.com
@@ -198,7 +187,6 @@ DOMAIN-SUFFIX,nagcloudcs.com
 DOMAIN-SUFFIX,nalrer.cn
 DOMAIN-SUFFIX,nextstudios.com
 DOMAIN-SUFFIX,nextworkshop.net
-DOMAIN-SUFFIX,nikke-en.com
 DOMAIN-SUFFIX,nikkigames.cn
 DOMAIN-SUFFIX,nikkigames.com.cn
 DOMAIN-SUFFIX,nzsiteres.com
@@ -237,7 +225,6 @@ DOMAIN-SUFFIX,shengqugames.com
 DOMAIN-SUFFIX,shyxhy.com
 DOMAIN-SUFFIX,skland.com
 DOMAIN-SUFFIX,skland.net
-DOMAIN-SUFFIX,skport.com
 DOMAIN-SUFFIX,skydweller.cn
 DOMAIN-SUFFIX,sl916.com
 DOMAIN-SUFFIX,supercellcommunity.cn
@@ -249,11 +236,9 @@ DOMAIN-SUFFIX,tapimg.com
 DOMAIN-SUFFIX,tapimg.net
 DOMAIN-SUFFIX,taptap.cn
 DOMAIN-SUFFIX,taptap.com
-DOMAIN-SUFFIX,taptap.io
 DOMAIN-SUFFIX,taptapdada.com
 DOMAIN-SUFFIX,tcfmglobal.com
 DOMAIN-SUFFIX,tencent-gcloud.com
-DOMAIN-SUFFIX,tencentgames.com
 DOMAIN-SUFFIX,tencentstart.com
 DOMAIN-SUFFIX,testplus.cn
 DOMAIN-SUFFIX,texasholdemcup.cn

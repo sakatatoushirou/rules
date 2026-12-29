@@ -1,5 +1,6 @@
 # Generated from https://github.com/v2fly/domain-list-community/tree/master/data/category-game-platforms-download
 
+.dl.playstation.net
 .egdownload.fastly-edge.com
 akamai.cdn.steampipe.steamcontent.com
 alibaba.cdn.steampipe.steamcontent.com
@@ -428,7 +429,6 @@ cdn-ws.content.steamchina.com
 cloudflare.epicgamescdn.com
 content.cdp.bethesda.net
 dl.delivery.mp.microsoft.com
-dl.playstation.net
 dl.steam.clngaa.com
 download.cdp.bethesda.net
 download.epicgames.com

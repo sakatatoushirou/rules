@@ -21,11 +21,13 @@ host-suffix, aliyunpds.com, proxy
 host-suffix, ap-southeast-1.aliyuncs.com, proxy
 host-suffix, cdngslb.com, proxy
 host-suffix, cn-beijing.aliyuncs.com, proxy
+host-suffix, cn-beijing.maas.aliyuncs.com, proxy
 host-suffix, cn-chengdu.aliyuncs.com, proxy
 host-suffix, cn-guangzhou.aliyuncs.com, proxy
 host-suffix, cn-hangzhou.aliyuncs.com, proxy
 host-suffix, cn-hongkong.aliyuncs.com, proxy
 host-suffix, cn-shanghai.aliyuncs.com, proxy
+host-suffix, dashscope.aliyuncs.com, proxy
 host-suffix, fcapp.run, proxy
 host-suffix, hichina.com, proxy
 host-suffix, hotfix-api.aliyuncs.com, proxy

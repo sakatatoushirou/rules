@@ -40,9 +40,6 @@
 .qianliaowang.com
 .qlchat.com
 .redelight.cn
-.rednote.com
-.rednote.com.my
-.rednotecdn.com
 .rnote.com
 .ruguoapp.com
 .shihuo.cn

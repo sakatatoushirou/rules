@@ -165,9 +165,7 @@ host-suffix, activision.com, proxy
 host-suffix, activisionblizzard.com, proxy
 host-suffix, activisionblizzardmedia.com, proxy
 host-suffix, aki-game.com, proxy
-host-suffix, aki-game.net, proxy
 host-suffix, aki-game2.com, proxy
-host-suffix, aki-game2.net, proxy
 host-suffix, aligames.com, proxy
 host-suffix, amdgaming.com, proxy
 host-suffix, amiibo.com, proxy
@@ -446,10 +444,6 @@ host-suffix, goto-game.org, proxy
 host-suffix, gotolink.net, proxy
 host-suffix, gouhuo.qq.com, proxy
 host-suffix, gpstatic.com, proxy
-host-suffix, gryphline.cn, proxy
-host-suffix, gryphline.com, proxy
-host-suffix, gryphline.com.cn, proxy
-host-suffix, gryphline.net, proxy
 host-suffix, gstore.val.manlaxy.com, proxy
 host-suffix, gtgres.com, proxy
 host-suffix, guoping123.com, proxy
@@ -468,7 +462,6 @@ host-suffix, heroesofthestorm.com, proxy
 host-suffix, heroesports.com, proxy
 host-suffix, herogame.com, proxy
 host-suffix, hextechmayhem.com, proxy
-host-suffix, hg-cdn.com, proxy
 host-suffix, hgto.cc, proxy
 host-suffix, highmoonstudios.com, proxy
 host-suffix, historyofdota.com, proxy
@@ -528,13 +521,10 @@ host-suffix, konamistyle.jp, proxy
 host-suffix, kraftonde.com, proxy
 host-suffix, ku25.com, proxy
 host-suffix, kurobbs.com, proxy
-host-suffix, kurogame-service.com, proxy
 host-suffix, kurogame.com, proxy
-host-suffix, kurogame.net, proxy
 host-suffix, kurogame.xyz, proxy
 host-suffix, kurogames-ads.com, proxy
 host-suffix, kurogames.com, proxy
-host-suffix, kurogames.net, proxy
 host-suffix, kyurem.com, proxy
 host-suffix, labycore.cn, proxy
 host-suffix, langrenclub.com, proxy
@@ -556,7 +546,6 @@ host-suffix, learnwithleague.com, proxy
 host-suffix, ledu.com, proxy
 host-suffix, legendofzelda.cn, proxy
 host-suffix, legendofzelda.com.cn, proxy
-host-suffix, levelinfinite.com, proxy
 host-suffix, leyuansu.com, proxy
 host-suffix, lezi.com, proxy
 host-suffix, limbuscompany.global, proxy
@@ -930,7 +919,6 @@ host-suffix, sketchfab.com, proxy
 host-suffix, skinswap.com, proxy
 host-suffix, skland.com, proxy
 host-suffix, skland.net, proxy
-host-suffix, skport.com, proxy
 host-suffix, skydweller.cn, proxy
 host-suffix, skylanders.com, proxy
 host-suffix, sl916.com, proxy
@@ -1027,7 +1015,6 @@ host-suffix, tapimg.com, proxy
 host-suffix, tapimg.net, proxy
 host-suffix, taptap.cn, proxy
 host-suffix, taptap.com, proxy
-host-suffix, taptap.io, proxy
 host-suffix, taptapdada.com, proxy
 host-suffix, tarkov.com, proxy
 host-suffix, tcfmglobal.com, proxy
@@ -1036,7 +1023,6 @@ host-suffix, teamneedforspeed.com, proxy
 host-suffix, tellmewhygame.com, proxy
 host-suffix, tellstones.com, proxy
 host-suffix, tencent-gcloud.com, proxy
-host-suffix, tencentgames.com, proxy
 host-suffix, tencentstart.com, proxy
 host-suffix, testplus.cn, proxy
 host-suffix, texasholdemcup.cn, proxy

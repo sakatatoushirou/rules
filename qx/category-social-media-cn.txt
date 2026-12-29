@@ -40,9 +40,6 @@ host-suffix, procg.cn, proxy
 host-suffix, qianliaowang.com, proxy
 host-suffix, qlchat.com, proxy
 host-suffix, redelight.cn, proxy
-host-suffix, rednote.com, proxy
-host-suffix, rednote.com.my, proxy
-host-suffix, rednotecdn.com, proxy
 host-suffix, rnote.com, proxy
 host-suffix, ruguoapp.com, proxy
 host-suffix, shihuo.cn, proxy

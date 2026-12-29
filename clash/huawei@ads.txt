@@ -3,4 +3,4 @@
 # Behavior: domain
 
 payload:
-  - "dt.dbankcloud.ru"
+  - "+.dt.dbankcloud.ru"

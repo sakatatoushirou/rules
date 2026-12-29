@@ -3,6 +3,7 @@
 # Behavior: domain
 
 payload:
+  - "+.dl.playstation.net"
   - "+.egdownload.fastly-edge.com"
   - "akamai.cdn.steampipe.steamcontent.com"
   - "alibaba.cdn.steampipe.steamcontent.com"
@@ -431,7 +432,6 @@ payload:
   - "cloudflare.epicgamescdn.com"
   - "content.cdp.bethesda.net"
   - "dl.delivery.mp.microsoft.com"
-  - "dl.playstation.net"
   - "dl.steam.clngaa.com"
   - "download.cdp.bethesda.net"
   - "download.epicgames.com"

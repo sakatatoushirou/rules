@@ -81,7 +81,6 @@ host, clck.yandex.net, proxy
 host, clck.yango.com, proxy
 host, click.rustore.ru, proxy
 host, disney.my.sentry.io, proxy
-host, dt.dbankcloud.ru, proxy
 host, error-tracking.megamarket.tech, proxy
 host, google-analytics-suite.ozon.ru, proxy
 host, informer.yandex.ru, proxy
@@ -414,6 +413,7 @@ host-suffix, doubleclick.com, proxy
 host-suffix, doubleclick.ne.jp, proxy
 host-suffix, doubleclick.net, proxy
 host-suffix, drmcmm.baidu.com, proxy
+host-suffix, dt.dbankcloud.ru, proxy
 host-suffix, dualstack-logs.amap.com, proxy
 host-suffix, duiwai.baidu.com, proxy
 host-suffix, dup.baidustatic.com, proxy

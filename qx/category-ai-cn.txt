@@ -86,7 +86,9 @@ host-suffix, miaoda.cn, proxy
 host-suffix, miaoyanai.com, proxy
 host-suffix, mimo.mi.com, proxy
 host-suffix, mimo.xiaomi.com, proxy
+host-suffix, minimax.cn, proxy
 host-suffix, minimaxi.com, proxy
+host-suffix, modelscope.cn, proxy
 host-suffix, moonshot.cn, proxy
 host-suffix, myparallelstory.com, proxy
 host-suffix, n.cn, proxy
@@ -100,6 +102,7 @@ host-suffix, pixeldance.com, proxy
 host-suffix, qianwen.aliyun.com, proxy
 host-suffix, qianwen.com, proxy
 host-suffix, qianwenai.com, proxy
+host-suffix, qianwenaiapi.com, proxy
 host-suffix, rwkv.cn, proxy
 host-suffix, rwkv.com, proxy
 host-suffix, safeskill.cn, proxy
@@ -110,6 +113,7 @@ host-suffix, sensefoundry.cn, proxy
 host-suffix, sensenova.cn, proxy
 host-suffix, sensetime.com, proxy
 host-suffix, shunjing.xin, proxy
+host-suffix, siliconflow.cn, proxy
 host-suffix, skillhub.cn, proxy
 host-suffix, sleeplesshorizon.cn, proxy
 host-suffix, stepfun.com, proxy

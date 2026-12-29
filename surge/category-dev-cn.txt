@@ -39,8 +39,6 @@
 .datasea.cn
 .deepin.cn
 .deepin.com
-.deepin.io
-.deepin.org
 .deepin.org.cn
 .dengguobi.com
 .devui.design

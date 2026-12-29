@@ -11,7 +11,6 @@ host, p3-novel.byteimg.com, proxy
 host, p6-ad-sign.byteimg.com, proxy
 host, p6-novel.byteimg.com, proxy
 host, p9-ad-sign.byteimg.com, proxy
-host, upos-hz-mirrorakam.akamaized.net, proxy
 host, ykimg.alicdn.com, proxy
 host-suffix, 11222.cn, proxy
 host-suffix, 123u.com, proxy
@@ -108,9 +107,7 @@ host-suffix, aireads.cn, proxy
 host-suffix, aisee.tv, proxy
 host-suffix, aixifan.com, proxy
 host-suffix, aki-game.com, proxy
-host-suffix, aki-game.net, proxy
 host-suffix, aki-game2.com, proxy
-host-suffix, aki-game2.net, proxy
 host-suffix, ali213.net, proxy
 host-suffix, aligames.com, proxy
 host-suffix, aliwx.com.cn, proxy
@@ -178,7 +175,6 @@ host-suffix, bilibili.cc, proxy
 host-suffix, bilibili.cn, proxy
 host-suffix, bilibili.com, proxy
 host-suffix, bilibili.net, proxy
-host-suffix, bilibili.tv, proxy
 host-suffix, bilibiligame.cn, proxy
 host-suffix, bilibiligame.co, proxy
 host-suffix, bilibiligame.net, proxy
@@ -196,7 +192,6 @@ host-suffix, biligame.com, proxy
 host-suffix, biligame.net, proxy
 host-suffix, biligo.com, proxy
 host-suffix, biliimg.com, proxy
-host-suffix, biliintl.com, proxy
 host-suffix, bilivideo.cn, proxy
 host-suffix, bilivideo.com, proxy
 host-suffix, bilivideo.net, proxy
@@ -266,7 +261,6 @@ host-suffix, douyucdn.cn, proxy
 host-suffix, douyucdn2.cn, proxy
 host-suffix, douyuscdn.com, proxy
 host-suffix, douyutv.com, proxy
-host-suffix, dreamcast.hk, proxy
 host-suffix, dtstatic.com, proxy
 host-suffix, duitang.com, proxy
 host-suffix, duoduocdn.com, proxy
@@ -396,10 +390,6 @@ host-suffix, goto-game.net.cn, proxy
 host-suffix, goto-game.org, proxy
 host-suffix, gotolink.net, proxy
 host-suffix, gouhuo.qq.com, proxy
-host-suffix, gryphline.cn, proxy
-host-suffix, gryphline.com, proxy
-host-suffix, gryphline.com.cn, proxy
-host-suffix, gryphline.net, proxy
 host-suffix, gtgres.com, proxy
 host-suffix, guoping123.com, proxy
 host-suffix, gzlzfm.com, proxy
@@ -418,7 +408,6 @@ host-suffix, heiyanimg.com, proxy
 host-suffix, hero.com, proxy
 host-suffix, heroesports.com, proxy
 host-suffix, herogame.com, proxy
-host-suffix, hg-cdn.com, proxy
 host-suffix, hgto.cc, proxy
 host-suffix, hifuntv.com, proxy
 host-suffix, hitv.com, proxy
@@ -489,7 +478,6 @@ host-suffix, imgo.tv, proxy
 host-suffix, inke.cn, proxy
 host-suffix, inkuai.com, proxy
 host-suffix, inkwai.com, proxy
-host-suffix, iq.com, proxy
 host-suffix, iqiyi.com, proxy
 host-suffix, iqiyipic.com, proxy
 host-suffix, ishuqi.com, proxy
@@ -542,13 +530,10 @@ host-suffix, kugouyouth.com, proxy
 host-suffix, kujiang.com, proxy
 host-suffix, kumiao.com, proxy
 host-suffix, kurobbs.com, proxy
-host-suffix, kurogame-service.com, proxy
 host-suffix, kurogame.com, proxy
-host-suffix, kurogame.net, proxy
 host-suffix, kurogame.xyz, proxy
 host-suffix, kurogames-ads.com, proxy
 host-suffix, kurogames.com, proxy
-host-suffix, kurogames.net, proxy
 host-suffix, kuwo.cn, proxy
 host-suffix, kuyin123.com, proxy
 host-suffix, kuyinxiu.com, proxy
@@ -574,7 +559,6 @@ host-suffix, leso.cn, proxy
 host-suffix, letv.com, proxy
 host-suffix, letvcdn.com, proxy
 host-suffix, letvimg.com, proxy
-host-suffix, levelinfinite.com, proxy
 host-suffix, leyuansu.com, proxy
 host-suffix, lezi.com, proxy
 host-suffix, lifexue.com, proxy
@@ -654,7 +638,6 @@ host-suffix, newstjk.com, proxy
 host-suffix, nextstudios.com, proxy
 host-suffix, nextvid.net, proxy
 host-suffix, nextworkshop.net, proxy
-host-suffix, nikke-en.com, proxy
 host-suffix, nikkigames.cn, proxy
 host-suffix, nikkigames.com.cn, proxy
 host-suffix, novelfm.com, proxy
@@ -752,7 +735,6 @@ host-suffix, shyxhy.com, proxy
 host-suffix, singworld.net, proxy
 host-suffix, skland.com, proxy
 host-suffix, skland.net, proxy
-host-suffix, skport.com, proxy
 host-suffix, skydweller.cn, proxy
 host-suffix, sl916.com, proxy
 host-suffix, smgbb.cn, proxy
@@ -773,11 +755,9 @@ host-suffix, tapimg.com, proxy
 host-suffix, tapimg.net, proxy
 host-suffix, taptap.cn, proxy
 host-suffix, taptap.com, proxy
-host-suffix, taptap.io, proxy
 host-suffix, taptapdada.com, proxy
 host-suffix, tcfmglobal.com, proxy
 host-suffix, tencent-gcloud.com, proxy
-host-suffix, tencentgames.com, proxy
 host-suffix, tencentmusic.com, proxy
 host-suffix, tencentstart.com, proxy
 host-suffix, testplus.cn, proxy
@@ -827,7 +807,6 @@ host-suffix, wasumedia.cn, proxy
 host-suffix, wcbygame.com, proxy
 host-suffix, we4399.com, proxy
 host-suffix, webgame163.com, proxy
-host-suffix, webnovel.com, proxy
 host-suffix, wegame.com, proxy
 host-suffix, wegame.com.cn, proxy
 host-suffix, wegameplus.com, proxy
@@ -887,9 +866,7 @@ host-suffix, yokagames.com, proxy
 host-suffix, yokaverse.com, proxy
 host-suffix, youba.com, proxy
 host-suffix, youku.com, proxy
-host-suffix, youku.tv, proxy
 host-suffix, youkuhonor.com, proxy
-host-suffix, youkuplay.com, proxy
 host-suffix, youxibao.com, proxy
 host-suffix, youxichaguan.com, proxy
 host-suffix, youxiniao.com, proxy

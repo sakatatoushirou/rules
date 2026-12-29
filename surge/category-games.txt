@@ -68,9 +68,7 @@
 .activisionblizzard.com
 .activisionblizzardmedia.com
 .aki-game.com
-.aki-game.net
 .aki-game2.com
-.aki-game2.net
 .aligames.com
 .amdgaming.com
 .amiibo.com
@@ -349,10 +347,6 @@
 .gotolink.net
 .gouhuo.qq.com
 .gpstatic.com
-.gryphline.cn
-.gryphline.com
-.gryphline.com.cn
-.gryphline.net
 .gstore.val.manlaxy.com
 .gtgres.com
 .guoping123.com
@@ -371,7 +365,6 @@
 .heroesports.com
 .herogame.com
 .hextechmayhem.com
-.hg-cdn.com
 .hgto.cc
 .highmoonstudios.com
 .historyofdota.com
@@ -431,13 +424,10 @@
 .kraftonde.com
 .ku25.com
 .kurobbs.com
-.kurogame-service.com
 .kurogame.com
-.kurogame.net
 .kurogame.xyz
 .kurogames-ads.com
 .kurogames.com
-.kurogames.net
 .kyurem.com
 .labycore.cn
 .langrenclub.com
@@ -459,7 +449,6 @@
 .ledu.com
 .legendofzelda.cn
 .legendofzelda.com.cn
-.levelinfinite.com
 .leyuansu.com
 .lezi.com
 .limbuscompany.global
@@ -833,7 +822,6 @@
 .skinswap.com
 .skland.com
 .skland.net
-.skport.com
 .skydweller.cn
 .skylanders.com
 .sl916.com
@@ -930,7 +918,6 @@
 .tapimg.net
 .taptap.cn
 .taptap.com
-.taptap.io
 .taptapdada.com
 .tarkov.com
 .tcfmglobal.com
@@ -939,7 +926,6 @@
 .tellmewhygame.com
 .tellstones.com
 .tencent-gcloud.com
-.tencentgames.com
 .tencentstart.com
 .testplus.cn
 .texasholdemcup.cn

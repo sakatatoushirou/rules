@@ -108,7 +108,6 @@
 .alogs.umeng.com
 .alogus.umeng.com
 .analytics.163.com
-.analytics.tiktok.com
 .apidns.kwd.inkuai.com
 .apple.www.letv.com
 .ar.umeng.com
@@ -216,7 +215,6 @@
 .hm.baidu.com
 .hmma.baidu.com
 .hq-tracking.qq.com
-.htrace.wetvinfo.com
 .httpdns-api.aliyuncs.com
 .httpdns-browser.platform.dbankcloud.cn
 .httpdns-sc.aliyuncs.com
@@ -449,7 +447,6 @@ ads3-normal.zijieapi.com
 ads5-normal-hl.zijieapi.com
 ads5-normal.zijieapi.com
 apilog-web.acfun.cn
-dt.dbankcloud.ru
 log-sdk.gifshow.com
 log3-applog-hl.fqnovel.com
 log3-applog.fqnovel.com

@@ -5,7 +5,6 @@ host, ads3-normal.zijieapi.com, proxy
 host, ads5-normal-hl.zijieapi.com, proxy
 host, ads5-normal.zijieapi.com, proxy
 host, apilog-web.acfun.cn, proxy
-host, dt.dbankcloud.ru, proxy
 host, log-sdk.gifshow.com, proxy
 host, log3-applog-hl.fqnovel.com, proxy
 host, log3-applog.fqnovel.com, proxy
@@ -127,7 +126,6 @@ host-suffix, alog.umengcloud.com, proxy
 host-suffix, alogs.umeng.com, proxy
 host-suffix, alogus.umeng.com, proxy
 host-suffix, analytics.163.com, proxy
-host-suffix, analytics.tiktok.com, proxy
 host-suffix, apidns.kwd.inkuai.com, proxy
 host-suffix, apple.www.letv.com, proxy
 host-suffix, ar.umeng.com, proxy
@@ -235,7 +233,6 @@ host-suffix, hdns.ksyun.com, proxy
 host-suffix, hm.baidu.com, proxy
 host-suffix, hmma.baidu.com, proxy
 host-suffix, hq-tracking.qq.com, proxy
-host-suffix, htrace.wetvinfo.com, proxy
 host-suffix, httpdns-api.aliyuncs.com, proxy
 host-suffix, httpdns-browser.platform.dbankcloud.cn, proxy
 host-suffix, httpdns-sc.aliyuncs.com, proxy

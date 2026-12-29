@@ -65,7 +65,6 @@ host-suffix, h-adashx.ut.ele.me, proxy
 host-suffix, h-adashx.ut.taobao.com, proxy
 host-suffix, h-adashx.ut.youku.com, proxy
 host-suffix, h-adashx4yt.ut.taobao.com, proxy
-host-suffix, htrace.wetvinfo.com, proxy
 host-suffix, ifacelog.iqiyi.com, proxy
 host-suffix, log-upload.mihoyo.com, proxy
 host-suffix, log.hunantv.com, proxy

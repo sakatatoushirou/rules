@@ -165,9 +165,7 @@ DOMAIN-SUFFIX,activision.com
 DOMAIN-SUFFIX,activisionblizzard.com
 DOMAIN-SUFFIX,activisionblizzardmedia.com
 DOMAIN-SUFFIX,aki-game.com
-DOMAIN-SUFFIX,aki-game.net
 DOMAIN-SUFFIX,aki-game2.com
-DOMAIN-SUFFIX,aki-game2.net
 DOMAIN-SUFFIX,aligames.com
 DOMAIN-SUFFIX,amdgaming.com
 DOMAIN-SUFFIX,amiibo.com
@@ -446,10 +444,6 @@ DOMAIN-SUFFIX,goto-game.org
 DOMAIN-SUFFIX,gotolink.net
 DOMAIN-SUFFIX,gouhuo.qq.com
 DOMAIN-SUFFIX,gpstatic.com
-DOMAIN-SUFFIX,gryphline.cn
-DOMAIN-SUFFIX,gryphline.com
-DOMAIN-SUFFIX,gryphline.com.cn
-DOMAIN-SUFFIX,gryphline.net
 DOMAIN-SUFFIX,gstore.val.manlaxy.com
 DOMAIN-SUFFIX,gtgres.com
 DOMAIN-SUFFIX,guoping123.com
@@ -468,7 +462,6 @@ DOMAIN-SUFFIX,heroesofthestorm.com
 DOMAIN-SUFFIX,heroesports.com
 DOMAIN-SUFFIX,herogame.com
 DOMAIN-SUFFIX,hextechmayhem.com
-DOMAIN-SUFFIX,hg-cdn.com
 DOMAIN-SUFFIX,hgto.cc
 DOMAIN-SUFFIX,highmoonstudios.com
 DOMAIN-SUFFIX,historyofdota.com
@@ -528,13 +521,10 @@ DOMAIN-SUFFIX,konamistyle.jp
 DOMAIN-SUFFIX,kraftonde.com
 DOMAIN-SUFFIX,ku25.com
 DOMAIN-SUFFIX,kurobbs.com
-DOMAIN-SUFFIX,kurogame-service.com
 DOMAIN-SUFFIX,kurogame.com
-DOMAIN-SUFFIX,kurogame.net
 DOMAIN-SUFFIX,kurogame.xyz
 DOMAIN-SUFFIX,kurogames-ads.com
 DOMAIN-SUFFIX,kurogames.com
-DOMAIN-SUFFIX,kurogames.net
 DOMAIN-SUFFIX,kyurem.com
 DOMAIN-SUFFIX,labycore.cn
 DOMAIN-SUFFIX,langrenclub.com
@@ -556,7 +546,6 @@ DOMAIN-SUFFIX,learnwithleague.com
 DOMAIN-SUFFIX,ledu.com
 DOMAIN-SUFFIX,legendofzelda.cn
 DOMAIN-SUFFIX,legendofzelda.com.cn
-DOMAIN-SUFFIX,levelinfinite.com
 DOMAIN-SUFFIX,leyuansu.com
 DOMAIN-SUFFIX,lezi.com
 DOMAIN-SUFFIX,limbuscompany.global
@@ -930,7 +919,6 @@ DOMAIN-SUFFIX,sketchfab.com
 DOMAIN-SUFFIX,skinswap.com
 DOMAIN-SUFFIX,skland.com
 DOMAIN-SUFFIX,skland.net
-DOMAIN-SUFFIX,skport.com
 DOMAIN-SUFFIX,skydweller.cn
 DOMAIN-SUFFIX,skylanders.com
 DOMAIN-SUFFIX,sl916.com
@@ -1027,7 +1015,6 @@ DOMAIN-SUFFIX,tapimg.com
 DOMAIN-SUFFIX,tapimg.net
 DOMAIN-SUFFIX,taptap.cn
 DOMAIN-SUFFIX,taptap.com
-DOMAIN-SUFFIX,taptap.io
 DOMAIN-SUFFIX,taptapdada.com
 DOMAIN-SUFFIX,tarkov.com
 DOMAIN-SUFFIX,tcfmglobal.com
@@ -1036,7 +1023,6 @@ DOMAIN-SUFFIX,teamneedforspeed.com
 DOMAIN-SUFFIX,tellmewhygame.com
 DOMAIN-SUFFIX,tellstones.com
 DOMAIN-SUFFIX,tencent-gcloud.com
-DOMAIN-SUFFIX,tencentgames.com
 DOMAIN-SUFFIX,tencentstart.com
 DOMAIN-SUFFIX,testplus.cn
 DOMAIN-SUFFIX,texasholdemcup.cn

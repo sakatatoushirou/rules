@@ -48,8 +48,6 @@ host-suffix, csto.com, proxy
 host-suffix, datasea.cn, proxy
 host-suffix, deepin.cn, proxy
 host-suffix, deepin.com, proxy
-host-suffix, deepin.io, proxy
-host-suffix, deepin.org, proxy
 host-suffix, deepin.org.cn, proxy
 host-suffix, dengguobi.com, proxy
 host-suffix, devui.design, proxy

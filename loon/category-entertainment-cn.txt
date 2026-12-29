@@ -11,7 +11,6 @@ DOMAIN,p3-novel.byteimg.com
 DOMAIN,p6-ad-sign.byteimg.com
 DOMAIN,p6-novel.byteimg.com
 DOMAIN,p9-ad-sign.byteimg.com
-DOMAIN,upos-hz-mirrorakam.akamaized.net
 DOMAIN,ykimg.alicdn.com
 DOMAIN-SUFFIX,11222.cn
 DOMAIN-SUFFIX,123u.com
@@ -108,9 +107,7 @@ DOMAIN-SUFFIX,aireads.cn
 DOMAIN-SUFFIX,aisee.tv
 DOMAIN-SUFFIX,aixifan.com
 DOMAIN-SUFFIX,aki-game.com
-DOMAIN-SUFFIX,aki-game.net
 DOMAIN-SUFFIX,aki-game2.com
-DOMAIN-SUFFIX,aki-game2.net
 DOMAIN-SUFFIX,ali213.net
 DOMAIN-SUFFIX,aligames.com
 DOMAIN-SUFFIX,aliwx.com.cn
@@ -178,7 +175,6 @@ DOMAIN-SUFFIX,bilibili.cc
 DOMAIN-SUFFIX,bilibili.cn
 DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,bilibili.net
-DOMAIN-SUFFIX,bilibili.tv
 DOMAIN-SUFFIX,bilibiligame.cn
 DOMAIN-SUFFIX,bilibiligame.co
 DOMAIN-SUFFIX,bilibiligame.net
@@ -196,7 +192,6 @@ DOMAIN-SUFFIX,biligame.com
 DOMAIN-SUFFIX,biligame.net
 DOMAIN-SUFFIX,biligo.com
 DOMAIN-SUFFIX,biliimg.com
-DOMAIN-SUFFIX,biliintl.com
 DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bilivideo.net
@@ -266,7 +261,6 @@ DOMAIN-SUFFIX,douyucdn.cn
 DOMAIN-SUFFIX,douyucdn2.cn
 DOMAIN-SUFFIX,douyuscdn.com
 DOMAIN-SUFFIX,douyutv.com
-DOMAIN-SUFFIX,dreamcast.hk
 DOMAIN-SUFFIX,dtstatic.com
 DOMAIN-SUFFIX,duitang.com
 DOMAIN-SUFFIX,duoduocdn.com
@@ -396,10 +390,6 @@ DOMAIN-SUFFIX,goto-game.net.cn
 DOMAIN-SUFFIX,goto-game.org
 DOMAIN-SUFFIX,gotolink.net
 DOMAIN-SUFFIX,gouhuo.qq.com
-DOMAIN-SUFFIX,gryphline.cn
-DOMAIN-SUFFIX,gryphline.com
-DOMAIN-SUFFIX,gryphline.com.cn
-DOMAIN-SUFFIX,gryphline.net
 DOMAIN-SUFFIX,gtgres.com
 DOMAIN-SUFFIX,guoping123.com
 DOMAIN-SUFFIX,gzlzfm.com
@@ -418,7 +408,6 @@ DOMAIN-SUFFIX,heiyanimg.com
 DOMAIN-SUFFIX,hero.com
 DOMAIN-SUFFIX,heroesports.com
 DOMAIN-SUFFIX,herogame.com
-DOMAIN-SUFFIX,hg-cdn.com
 DOMAIN-SUFFIX,hgto.cc
 DOMAIN-SUFFIX,hifuntv.com
 DOMAIN-SUFFIX,hitv.com
@@ -489,7 +478,6 @@ DOMAIN-SUFFIX,imgo.tv
 DOMAIN-SUFFIX,inke.cn
 DOMAIN-SUFFIX,inkuai.com
 DOMAIN-SUFFIX,inkwai.com
-DOMAIN-SUFFIX,iq.com
 DOMAIN-SUFFIX,iqiyi.com
 DOMAIN-SUFFIX,iqiyipic.com
 DOMAIN-SUFFIX,ishuqi.com
@@ -542,13 +530,10 @@ DOMAIN-SUFFIX,kugouyouth.com
 DOMAIN-SUFFIX,kujiang.com
 DOMAIN-SUFFIX,kumiao.com
 DOMAIN-SUFFIX,kurobbs.com
-DOMAIN-SUFFIX,kurogame-service.com
 DOMAIN-SUFFIX,kurogame.com
-DOMAIN-SUFFIX,kurogame.net
 DOMAIN-SUFFIX,kurogame.xyz
 DOMAIN-SUFFIX,kurogames-ads.com
 DOMAIN-SUFFIX,kurogames.com
-DOMAIN-SUFFIX,kurogames.net
 DOMAIN-SUFFIX,kuwo.cn
 DOMAIN-SUFFIX,kuyin123.com
 DOMAIN-SUFFIX,kuyinxiu.com
@@ -574,7 +559,6 @@ DOMAIN-SUFFIX,leso.cn
 DOMAIN-SUFFIX,letv.com
 DOMAIN-SUFFIX,letvcdn.com
 DOMAIN-SUFFIX,letvimg.com
-DOMAIN-SUFFIX,levelinfinite.com
 DOMAIN-SUFFIX,leyuansu.com
 DOMAIN-SUFFIX,lezi.com
 DOMAIN-SUFFIX,lifexue.com
@@ -654,7 +638,6 @@ DOMAIN-SUFFIX,newstjk.com
 DOMAIN-SUFFIX,nextstudios.com
 DOMAIN-SUFFIX,nextvid.net
 DOMAIN-SUFFIX,nextworkshop.net
-DOMAIN-SUFFIX,nikke-en.com
 DOMAIN-SUFFIX,nikkigames.cn
 DOMAIN-SUFFIX,nikkigames.com.cn
 DOMAIN-SUFFIX,novelfm.com
@@ -752,7 +735,6 @@ DOMAIN-SUFFIX,shyxhy.com
 DOMAIN-SUFFIX,singworld.net
 DOMAIN-SUFFIX,skland.com
 DOMAIN-SUFFIX,skland.net
-DOMAIN-SUFFIX,skport.com
 DOMAIN-SUFFIX,skydweller.cn
 DOMAIN-SUFFIX,sl916.com
 DOMAIN-SUFFIX,smgbb.cn
@@ -773,11 +755,9 @@ DOMAIN-SUFFIX,tapimg.com
 DOMAIN-SUFFIX,tapimg.net
 DOMAIN-SUFFIX,taptap.cn
 DOMAIN-SUFFIX,taptap.com
-DOMAIN-SUFFIX,taptap.io
 DOMAIN-SUFFIX,taptapdada.com
 DOMAIN-SUFFIX,tcfmglobal.com
 DOMAIN-SUFFIX,tencent-gcloud.com
-DOMAIN-SUFFIX,tencentgames.com
 DOMAIN-SUFFIX,tencentmusic.com
 DOMAIN-SUFFIX,tencentstart.com
 DOMAIN-SUFFIX,testplus.cn
@@ -827,7 +807,6 @@ DOMAIN-SUFFIX,wasumedia.cn
 DOMAIN-SUFFIX,wcbygame.com
 DOMAIN-SUFFIX,we4399.com
 DOMAIN-SUFFIX,webgame163.com
-DOMAIN-SUFFIX,webnovel.com
 DOMAIN-SUFFIX,wegame.com
 DOMAIN-SUFFIX,wegame.com.cn
 DOMAIN-SUFFIX,wegameplus.com
@@ -887,9 +866,7 @@ DOMAIN-SUFFIX,yokagames.com
 DOMAIN-SUFFIX,yokaverse.com
 DOMAIN-SUFFIX,youba.com
 DOMAIN-SUFFIX,youku.com
-DOMAIN-SUFFIX,youku.tv
 DOMAIN-SUFFIX,youkuhonor.com
-DOMAIN-SUFFIX,youkuplay.com
 DOMAIN-SUFFIX,youxibao.com
 DOMAIN-SUFFIX,youxichaguan.com
 DOMAIN-SUFFIX,youxiniao.com

@@ -12,7 +12,6 @@ host, beck-online.beck.de, proxy
 host, blizzard.nefficient.co.kr, proxy
 host, browser-intake-datadoghq.com, proxy
 host, bybit.ada.support, proxy
-host, bytedance.map.fastly.net, proxy
 host, cbsi.live.ott.irdeto.com, proxy
 host, cbsplaylistserver.aws.syncbak.com, proxy
 host, cbsservice.aws.syncbak.com, proxy
@@ -32,7 +31,6 @@ host, f3b7q2p3.ssl.hwcdn.net, proxy
 host, faronics.kayako.com, proxy
 host, firstsearch.oclc.org, proxy
 host, github-api.arkoselabs.com, proxy
-host, gitlab-assets.oss-cn-hongkong.aliyuncs.com, proxy
 host, gog-cdn-lumen.secure2.footprint.net, proxy
 host, hb4bbbbb.pmhcjk.com, proxy
 host, holoxx.f5.si, proxy
@@ -63,8 +61,6 @@ host, ntppool1.time.nl, proxy
 host, ntppool2.time.nl, proxy
 host, ood.opsource.net, proxy
 host, openai.qualtrics.com, proxy
-host, p16-tiktok-dm-sticker-sign-sg.ibyteimg.com, proxy
-host, p16-tiktokcdn-com.akamaized.net, proxy
 host, public-us-pingsx.api.clonoth.com, proxy
 host, q676790b.pmhcjk.com, proxy
 host, report.ap.yandex-net.ru, proxy
@@ -100,7 +96,6 @@ host, time.nrc.ca, proxy
 host, time.smg.gov.mo, proxy
 host, time.ufe.cz, proxy
 host, ubisoft.siteintercept.qualtrics.com, proxy
-host, upos-hz-mirrorakam.akamaized.net, proxy
 host, vsmarketplacebadge.apphb.com, proxy
 host, wetv.qq.com, proxy
 host, widgets.stripst.com, proxy
@@ -7582,9 +7577,7 @@ host-suffix, esmarthealth.com, proxy
 host-suffix, esmatube.com, proxy
 host-suffix, esopworld.com, proxy
 host-suffix, esp32.com, proxy
-host-suffix, esp8266.cn, proxy
 host-suffix, esp8266.com, proxy
-host-suffix, esp8266.com.cn, proxy
 host-suffix, espadoldettol.com.ar, proxy
 host-suffix, esperanzagomez.org, proxy
 host-suffix, espn.co.uk, proxy
@@ -7594,9 +7587,7 @@ host-suffix, espncdn.com, proxy
 host-suffix, espnqa.com, proxy
 host-suffix, esports.gg, proxy
 host-suffix, esposasymaridos.com, proxy
-host-suffix, espressif.cn, proxy
 host-suffix, espressif.com, proxy
-host-suffix, espressif.com.cn, proxy
 host-suffix, esri.com, proxy
 host-suffix, esrt.online, proxy
 host-suffix, esrt.press, proxy
@@ -10772,7 +10763,6 @@ host-suffix, hsbc.com.au, proxy
 host-suffix, hsbc.com.bd, proxy
 host-suffix, hsbc.com.bh, proxy
 host-suffix, hsbc.com.br, proxy
-host-suffix, hsbc.com.cn, proxy
 host-suffix, hsbc.com.eg, proxy
 host-suffix, hsbc.com.hk, proxy
 host-suffix, hsbc.com.mo, proxy
@@ -10792,10 +10782,8 @@ host-suffix, hsbc.net, proxy
 host-suffix, hsbc.uk, proxy
 host-suffix, hsbcamanah.com.my, proxy
 host-suffix, hsbcinnovationbanking.com, proxy
-host-suffix, hsbcinsurance.com.cn, proxy
 host-suffix, hsbcnet.com, proxy
 host-suffix, hsbcprivatebank.com, proxy
-host-suffix, hsbcqh.com.cn, proxy
 host-suffix, hsbctrinkaus.de, proxy
 host-suffix, hsex.icu, proxy
 host-suffix, hsex.men, proxy
@@ -20497,10 +20485,7 @@ host-suffix, tiktok-row.net, proxy
 host-suffix, tiktok.com, proxy
 host-suffix, tiktokcdn-eu.com, proxy
 host-suffix, tiktokcdn-us.com, proxy
-host-suffix, tiktokcdn-us.com.edgesuite.net, proxy
 host-suffix, tiktokcdn.com, proxy
-host-suffix, tiktokcdn.com.akamaized.net, proxy
-host-suffix, tiktokcdn.com.edgesuite.net, proxy
 host-suffix, tiktokd.net, proxy
 host-suffix, tiktokd.org, proxy
 host-suffix, tiktokeu-cdn.com, proxy
@@ -20510,8 +20495,6 @@ host-suffix, tiktokrow-cdn.com, proxy
 host-suffix, tiktokshop.com, proxy
 host-suffix, tiktokstaticb.com, proxy
 host-suffix, tiktokv.com, proxy
-host-suffix, tiktokv.com.edgekey.net, proxy
-host-suffix, tiktokv.com.edgesuite.net, proxy
 host-suffix, tiktokv.eu, proxy
 host-suffix, tiktokv.us, proxy
 host-suffix, tiktokvapp.com, proxy

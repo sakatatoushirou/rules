@@ -12,7 +12,6 @@ DOMAIN,beck-online.beck.de
 DOMAIN,blizzard.nefficient.co.kr
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,bybit.ada.support
-DOMAIN,bytedance.map.fastly.net
 DOMAIN,cbsi.live.ott.irdeto.com
 DOMAIN,cbsplaylistserver.aws.syncbak.com
 DOMAIN,cbsservice.aws.syncbak.com
@@ -32,7 +31,6 @@ DOMAIN,f3b7q2p3.ssl.hwcdn.net
 DOMAIN,faronics.kayako.com
 DOMAIN,firstsearch.oclc.org
 DOMAIN,github-api.arkoselabs.com
-DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
 DOMAIN,gog-cdn-lumen.secure2.footprint.net
 DOMAIN,hb4bbbbb.pmhcjk.com
 DOMAIN,holoxx.f5.si
@@ -63,8 +61,6 @@ DOMAIN,ntppool1.time.nl
 DOMAIN,ntppool2.time.nl
 DOMAIN,ood.opsource.net
 DOMAIN,openai.qualtrics.com
-DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
-DOMAIN,p16-tiktokcdn-com.akamaized.net
 DOMAIN,public-us-pingsx.api.clonoth.com
 DOMAIN,q676790b.pmhcjk.com
 DOMAIN,report.ap.yandex-net.ru
@@ -100,7 +96,6 @@ DOMAIN,time.nrc.ca
 DOMAIN,time.smg.gov.mo
 DOMAIN,time.ufe.cz
 DOMAIN,ubisoft.siteintercept.qualtrics.com
-DOMAIN,upos-hz-mirrorakam.akamaized.net
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN,wetv.qq.com
 DOMAIN,widgets.stripst.com
@@ -7582,9 +7577,7 @@ DOMAIN-SUFFIX,esmarthealth.com
 DOMAIN-SUFFIX,esmatube.com
 DOMAIN-SUFFIX,esopworld.com
 DOMAIN-SUFFIX,esp32.com
-DOMAIN-SUFFIX,esp8266.cn
 DOMAIN-SUFFIX,esp8266.com
-DOMAIN-SUFFIX,esp8266.com.cn
 DOMAIN-SUFFIX,espadoldettol.com.ar
 DOMAIN-SUFFIX,esperanzagomez.org
 DOMAIN-SUFFIX,espn.co.uk
@@ -7594,9 +7587,7 @@ DOMAIN-SUFFIX,espncdn.com
 DOMAIN-SUFFIX,espnqa.com
 DOMAIN-SUFFIX,esports.gg
 DOMAIN-SUFFIX,esposasymaridos.com
-DOMAIN-SUFFIX,espressif.cn
 DOMAIN-SUFFIX,espressif.com
-DOMAIN-SUFFIX,espressif.com.cn
 DOMAIN-SUFFIX,esri.com
 DOMAIN-SUFFIX,esrt.online
 DOMAIN-SUFFIX,esrt.press
@@ -10772,7 +10763,6 @@ DOMAIN-SUFFIX,hsbc.com.au
 DOMAIN-SUFFIX,hsbc.com.bd
 DOMAIN-SUFFIX,hsbc.com.bh
 DOMAIN-SUFFIX,hsbc.com.br
-DOMAIN-SUFFIX,hsbc.com.cn
 DOMAIN-SUFFIX,hsbc.com.eg
 DOMAIN-SUFFIX,hsbc.com.hk
 DOMAIN-SUFFIX,hsbc.com.mo
@@ -10792,10 +10782,8 @@ DOMAIN-SUFFIX,hsbc.net
 DOMAIN-SUFFIX,hsbc.uk
 DOMAIN-SUFFIX,hsbcamanah.com.my
 DOMAIN-SUFFIX,hsbcinnovationbanking.com
-DOMAIN-SUFFIX,hsbcinsurance.com.cn
 DOMAIN-SUFFIX,hsbcnet.com
 DOMAIN-SUFFIX,hsbcprivatebank.com
-DOMAIN-SUFFIX,hsbcqh.com.cn
 DOMAIN-SUFFIX,hsbctrinkaus.de
 DOMAIN-SUFFIX,hsex.icu
 DOMAIN-SUFFIX,hsex.men
@@ -20497,10 +20485,7 @@ DOMAIN-SUFFIX,tiktok-row.net
 DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,tiktokcdn-eu.com
 DOMAIN-SUFFIX,tiktokcdn-us.com
-DOMAIN-SUFFIX,tiktokcdn-us.com.edgesuite.net
 DOMAIN-SUFFIX,tiktokcdn.com
-DOMAIN-SUFFIX,tiktokcdn.com.akamaized.net
-DOMAIN-SUFFIX,tiktokcdn.com.edgesuite.net
 DOMAIN-SUFFIX,tiktokd.net
 DOMAIN-SUFFIX,tiktokd.org
 DOMAIN-SUFFIX,tiktokeu-cdn.com
@@ -20510,8 +20495,6 @@ DOMAIN-SUFFIX,tiktokrow-cdn.com
 DOMAIN-SUFFIX,tiktokshop.com
 DOMAIN-SUFFIX,tiktokstaticb.com
 DOMAIN-SUFFIX,tiktokv.com
-DOMAIN-SUFFIX,tiktokv.com.edgekey.net
-DOMAIN-SUFFIX,tiktokv.com.edgesuite.net
 DOMAIN-SUFFIX,tiktokv.eu
 DOMAIN-SUFFIX,tiktokv.us
 DOMAIN-SUFFIX,tiktokvapp.com

@@ -39,7 +39,7 @@ jobs:
           path: domain-list-community
           persist-credentials: false
 
-      - name: Checkout subscription inventory
+      - name: Checkout previous release
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: release
@@ -56,9 +56,11 @@ jobs:
         shell: bash
         run: |
           upstream=$(git -C domain-list-community rev-parse HEAD)
-          cp -R release/{clash,loon,qx,surge} previous/
+          for client in clash loon qx surge; do
+            rsync -a --checksum --delete "release/$client/" "previous/$client/"
+          done
           cd previous
-          git add -- clash loon qx surge
+          git add -A -- clash loon qx surge
           if git diff --cached --quiet; then
             echo "Subscriptions unchanged"
             exit 0

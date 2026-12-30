@@ -164,11 +164,8 @@ func load(dirs ...string) (catalog, error) {
 	return c, nil
 }
 
-func (inc inclusion) matches(e *entry, restoreTag string) bool {
+func (inc inclusion) matches(e *entry) bool {
 	for _, t := range inc.filters {
-		if restoreTag != "" && t == "-"+restoreTag {
-			continue
-		}
 		tag, exclude := strings.CutPrefix(t, "-")
 		if slices.Contains(e.tags, tag) == exclude {
 			return false

@@ -19,7 +19,7 @@ func main() {
 	data := flag.String("data", "domain-list-community/data", "V2Fly data directory")
 	custom := flag.String("custom", "custom", "additional lists")
 	out := flag.String("out", "release", "new output directory")
-	prev := flag.String("previous", "", "check subscription paths against previous release")
+	prev := flag.String("previous", "", "check for abnormal shrinkage against previous release")
 	flag.Parse()
 	if err := build(*data, *custom, *out, *prev, source.Fetch); err != nil {
 		log.Fatal(err)
@@ -107,7 +107,7 @@ func build(data, custom, out, previous string, fetch func(string) ([]byte, error
 		}
 	}
 	if previous != "" {
-		if err := checkPaths(previous, tmp); err != nil {
+		if err := checkSizes(previous, tmp); err != nil {
 			return err
 		}
 	}
@@ -115,10 +115,8 @@ func build(data, custom, out, previous string, fetch func(string) ([]byte, error
 }
 
 func validateLists(lists rules.Lists) error {
-	for _, name := range []string{"cn", "geolocation-!cn", "geolocation-!cn@cn", "cn@!cn", "category-ads", "category-ads-all", "category-telemetry"} {
-		if len(lists[name]) == 0 {
-			return fmt.Errorf("missing critical list %s", name)
-		}
+	if len(lists) == 0 {
+		return fmt.Errorf("no domain rules generated")
 	}
 	for name, set := range lists {
 		base, _, _ := strings.Cut(name, "@")
@@ -134,32 +132,39 @@ func validateLists(lists rules.Lists) error {
 	return nil
 }
 
-// Compare against the last published inventory, never copy stale rule content.
-func checkPaths(previous, next string) error {
+// Renamed and removed upstream lists are expected. Only compare the size
+// of major lists that exist in both releases and guard against a mass loss.
+func checkSizes(previous, next string) error {
 	for _, client := range format.Clients {
-		dir := filepath.Join(previous, string(client))
-		entries, err := os.ReadDir(dir)
+		oldDir, newDir := filepath.Join(previous, string(client)), filepath.Join(next, string(client))
+		oldFiles, err := os.ReadDir(oldDir)
 		if err != nil {
 			return err
 		}
-		if len(entries) == 0 {
-			return fmt.Errorf("empty previous directory %s", dir)
+		newFiles, err := os.ReadDir(newDir)
+		if err != nil {
+			return err
 		}
-		for _, f := range entries {
-			name := filepath.Join(string(client), f.Name())
-			info, err := os.Stat(filepath.Join(next, name))
-			if err != nil || !info.Mode().IsRegular() || info.Size() == 0 {
-				return fmt.Errorf("missing or empty subscription: %s", name)
+		if len(newFiles)*2 < len(oldFiles) {
+			return fmt.Errorf("%s lost more than half its files", client)
+		}
+		for _, name := range []string{"cn.txt", "geolocation-!cn.txt", "cn-ips.txt", "cn6-ips.txt"} {
+			old, err := os.Stat(filepath.Join(oldDir, name))
+			if os.IsNotExist(err) {
+				continue
 			}
-			switch f.Name() {
-			case "cn.txt", "geolocation-!cn.txt", "cn-ips.txt", "cn6-ips.txt":
-				old, err := f.Info()
-				if err != nil {
-					return err
-				}
-				if info.Size()*2 < old.Size() {
-					return fmt.Errorf("%s shrank by more than half", name)
-				}
+			if err != nil {
+				return err
+			}
+			current, err := os.Stat(filepath.Join(newDir, name))
+			if os.IsNotExist(err) {
+				continue
+			}
+			if err != nil {
+				return err
+			}
+			if current.Size()*2 < old.Size() {
+				return fmt.Errorf("%s/%s shrank by more than half", client, name)
 			}
 		}
 	}

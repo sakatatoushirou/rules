@@ -22,6 +22,9 @@ func TestBuildSubscriptions(t *testing.T) {
 	}
 	for file, data := range map[string]string{
 		"cn":                 "include:tencent @-!cn",
+		"category-cn-expat":  "include:tencent @!cn",
+		"yadro":              "yadro.com\nyadro.ru @telemetry",
+		"category-ru":        "include:yadro",
 		"tencent":            "qq.com\nfull:wetv.qq.com @!cn",
 		"apple":              "apple.com\nadvertising.apple.com @ads\nfull:cn.apple.com @cn",
 		"geolocation-!cn":    "include:apple",
@@ -62,29 +65,45 @@ func TestBuildSubscriptions(t *testing.T) {
 			t.Errorf("%s downloaded %d times", url, n)
 		}
 	}
+	// Upstream moved the only telemetry entry from yadro into category-ru.
+	write(filepath.Join(dir, "yadro"), "yadro.com")
+	write(filepath.Join(dir, "category-ru"), "include:yadro\nyadro.ru @telemetry")
 	if err := build(dir, custom, out, previous, fetch); err != nil {
 		t.Fatal(err)
 	}
 	for file, line := range map[string]string{
-		"loon/geolocation-!cn.txt":    "DOMAIN,wetv.qq.com",
-		"qx/geolocation-!cn@cn.txt":   "host, cn.apple.com, direct",
-		"loon/cn@!cn.txt":             "DOMAIN,wetv.qq.com",
-		"surge/cn6-ips.txt":           "IP-CIDR6,2408:4001::/32",
-		"qx/cn6-ips.txt":              "ip6-cidr, 2408:4001::/32, direct",
-		"clash/apple.txt":             `  - "custom.test"`,
-		"loon/category-ads.txt":       "DOMAIN-SUFFIX,advertising.apple.com",
-		"qx/public-dns-domain.txt":    "host-suffix, dns.jd.com, direct",
-		"surge/public-dns-domain.txt": ".dns.jd.com",
+		"loon/category-ru@telemetry.txt": "DOMAIN-SUFFIX,yadro.ru",
+		"qx/geolocation-!cn@cn.txt":      "host, cn.apple.com, direct",
+		"loon/category-cn-expat.txt":     "DOMAIN,wetv.qq.com",
+		"surge/cn6-ips.txt":              "IP-CIDR6,2408:4001::/32",
+		"qx/cn6-ips.txt":                 "ip6-cidr, 2408:4001::/32, direct",
+		"clash/apple.txt":                `  - "custom.test"`,
+		"loon/category-ads.txt":          "DOMAIN-SUFFIX,advertising.apple.com",
+		"qx/public-dns-domain.txt":       "host-suffix, dns.jd.com, direct",
+		"surge/public-dns-domain.txt":    ".dns.jd.com",
 	} {
 		data, err := os.ReadFile(filepath.Join(out, file))
 		if err != nil || !bytes.Contains(data, []byte("\n"+line+"\n")) {
 			t.Errorf("%s missing %q: %v", file, line, err)
 		}
 	}
-	write(filepath.Join(previous, "loon", "old.txt"), "old subscription")
+	for _, client := range []string{"clash", "loon", "qx", "surge"} {
+		path := filepath.Join(client, "yadro@telemetry.txt")
+		if _, err := os.Stat(filepath.Join(previous, path)); err != nil {
+			t.Fatal(err)
+		}
+		if _, err := os.Stat(filepath.Join(out, path)); !errors.Is(err, os.ErrNotExist) {
+			t.Errorf("obsolete file %s: %v", path, err)
+		}
+		data, err := os.ReadFile(filepath.Join(out, client, "category-ru@telemetry.txt"))
+		if err != nil || !bytes.Contains(data, []byte("yadro.ru")) {
+			t.Errorf("missing migrated rule for %s", client)
+		}
+	}
+	write(filepath.Join(previous, "loon", "cn.txt"), strings.Repeat("old rule\n", 200))
 	broken := filepath.Join(root, "broken")
-	if err := build(dir, custom, broken, previous, fetch); err == nil || !strings.Contains(err.Error(), "old.txt") {
-		t.Fatalf("path guard: %v", err)
+	if err := build(dir, custom, broken, previous, fetch); err == nil || !strings.Contains(err.Error(), "shrank") {
+		t.Fatalf("size guard: %v", err)
 	}
 	if _, err := os.Stat(broken); !errors.Is(err, os.ErrNotExist) {
 		t.Fatal("partial release published")

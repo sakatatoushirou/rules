@@ -25,11 +25,15 @@ func TestSelectiveIncludeBeforePruning(t *testing.T) {
 		"category-ads": "include:apple @ads\n",
 		"nested":       "include:category-ads @ads @-cn\n",
 		"both":         "include:apple @cn @ads\n",
+		"empty":        "include:apple @unused",
 		"unrelated":    "notapple.com\ninclude:apple\n",
 	})
 	got, err := Build(src)
 	if err != nil {
 		t.Fatal(err)
+	}
+	if _, ok := got["empty"]; ok {
+		t.Error("unexpected empty selection")
 	}
 	ad := Rule{Suffix, "advertising.apple.com"}
 	api := Rule{Full, "api.apple.com"}
@@ -44,7 +48,7 @@ func TestSelectiveIncludeBeforePruning(t *testing.T) {
 	}
 }
 
-func TestCompatibilityAndRegionOrder(t *testing.T) {
+func TestUpstreamRegionAndTagSelection(t *testing.T) {
 	src := fixture(t, map[string]string{
 		"tencent":           "qq.com\nfull:wetv.qq.com @!cn",
 		"geolocation-cn":    "include:tencent @-!cn\nshared.test",
@@ -59,28 +63,32 @@ func TestCompatibilityAndRegionOrder(t *testing.T) {
 		t.Fatal(err)
 	}
 	wetv := Rule{Full, "wetv.qq.com"}
-	for _, name := range []string{"cn@!cn", "geolocation-cn@!cn", "category-cn-expat", "geolocation-!cn", "tencent@!cn"} {
+	for _, name := range []string{"category-cn-expat", "tencent@!cn"} {
 		if !lists[name][wetv] {
 			t.Errorf("%s missing exact WeTV exception", name)
 		}
 	}
-	if lists["cn"][wetv] || lists["cn@!cn"].covers(Rule{Full, "foo.wetv.qq.com"}) {
-		t.Error("incorrect exact host scope")
-	}
-	if !reflect.DeepEqual(lists["category-ads@cn"], Set{Rule{Suffix, "ads.example.org"}: true}) {
-		t.Error("legacy @cn contains unrelated sites")
-	}
-	for r := range lists["cn"] {
-		if lists["geolocation-!cn"][r] {
-			t.Errorf("duplicate region rule %v", r)
+	for _, name := range []string{"cn", "geolocation-cn", "geolocation-!cn"} {
+		if lists[name][wetv] {
+			t.Errorf("unexpected WeTV rule in %s", name)
 		}
 	}
+	for _, name := range []string{"cn@!cn", "geolocation-cn@!cn", "category-ads@cn"} {
+		if _, exists := lists[name]; exists {
+			t.Errorf("synthesized tag list %s", name)
+		}
+	}
+	shared := Rule{Suffix, "shared.test"}
+	if !lists["cn"][shared] || !lists["geolocation-!cn"][shared] {
+		t.Error("independent source lists must not overwrite each other")
+	}
 	for host, want := range map[string]string{
-		"wetv.qq.com": "cn@!cn", "www.qq.com": "cn", "cn.apple.com": "geolocation-!cn@cn", "www.apple.com": "geolocation-!cn",
+		"wetv.qq.com": "category-cn-expat", "foo.wetv.qq.com": "cn", "www.qq.com": "cn", "cn.apple.com": "geolocation-!cn@cn", "www.apple.com": "geolocation-!cn",
 	} {
 		got := ""
-		for _, list := range []string{"geolocation-!cn@cn", "cn@!cn", "cn", "geolocation-!cn"} {
-			if lists[list].covers(Rule{Full, host}) {
+		for _, list := range []string{"geolocation-!cn@cn", "category-cn-expat", "cn", "geolocation-!cn"} {
+			r := Rule{Full, host}
+			if lists[list][r] || lists[list].hasParent(r) {
 				got = list
 				break
 			}

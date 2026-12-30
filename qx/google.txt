@@ -31,6 +31,7 @@ host-suffix, adgoogle.net, proxy
 host-suffix, admeld.com, proxy
 host-suffix, admob-cn.com, proxy
 host-suffix, admob.com, proxy
+host-suffix, adsbygoogle.com, proxy
 host-suffix, adsense.com, proxy
 host-suffix, adsensecustomsearchads.com, proxy
 host-suffix, adsenseformobileapps.com, proxy
@@ -266,6 +267,7 @@ host-suffix, google-analytics.com, proxy
 host-suffix, google-syndication.com, proxy
 host-suffix, google.ad, proxy
 host-suffix, google.ae, proxy
+host-suffix, google.ai, proxy
 host-suffix, google.al, proxy
 host-suffix, google.am, proxy
 host-suffix, google.as, proxy
@@ -488,6 +490,7 @@ host-suffix, googleearth.com, proxy
 host-suffix, googlefiber.com, proxy
 host-suffix, googlefiber.net, proxy
 host-suffix, googlefinland.com, proxy
+host-suffix, googlegroups.com, proxy
 host-suffix, googlemail.com, proxy
 host-suffix, googlemaps.com, proxy
 host-suffix, googleoptimize-cn.com, proxy

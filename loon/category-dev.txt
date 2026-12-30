@@ -89,6 +89,7 @@ DOMAIN-SUFFIX,artixlinux.org
 DOMAIN-SUFFIX,askubuntu.com
 DOMAIN-SUFFIX,atom.io
 DOMAIN-SUFFIX,atscaleconference.com
+DOMAIN-SUFFIX,azurecr.cn
 DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,badgen.net
 DOMAIN-SUFFIX,bintray.com
@@ -461,6 +462,7 @@ DOMAIN-SUFFIX,polymerproject.org
 DOMAIN-SUFFIX,poshtestgallery.com
 DOMAIN-SUFFIX,postgresql.org
 DOMAIN-SUFFIX,postman.com
+DOMAIN-SUFFIX,protobuf.dev
 DOMAIN-SUFFIX,pub.dev
 DOMAIN-SUFFIX,putty.org
 DOMAIN-SUFFIX,pwabuilder.com

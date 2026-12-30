@@ -353,7 +353,6 @@ payload:
   - "+.leagueoflegends.cn"
   - "+.legendofzelda.cn"
   - "+.legendofzelda.com.cn"
-  - "+.lenovo.com.cdn.cloudflare.net"
   - "+.licdn.cn"
   - "+.linkedin.cn"
   - "+.livephotos.cn"

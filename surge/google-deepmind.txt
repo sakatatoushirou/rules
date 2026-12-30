@@ -18,6 +18,7 @@
 .gemini.gstatic.com
 .gemma.ai
 .generativeai.google
+.google.ai
 .jules.google
 .jules.google.com
 .labs.google

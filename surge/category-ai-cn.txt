@@ -13,6 +13,7 @@
 .building.fun
 .butterfly-static.cn
 .butterflyai.cn
+.chat.baidu.com
 .chatglm.cn
 .chatterfly.cn
 .chatterfly.tencent.com
@@ -134,6 +135,7 @@
 .xiezuocat.com
 .xinghuo.xfyun.cn
 .xingyeai.com
+.yiyan.baidu.com
 .yoma.cn
 .yuanbao.tencent.com
 .yuanqi.tencent.com

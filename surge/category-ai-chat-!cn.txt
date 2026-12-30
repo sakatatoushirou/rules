@@ -95,6 +95,7 @@
 .gemma.ai
 .generativeai.google
 .githubcopilot.com
+.google.ai
 .grazie.ai
 .grazie.aws.intellij.net
 .grok.com
@@ -196,6 +197,7 @@
 .vibes.ai
 .windsurf.build
 .windsurf.com
+.workbuddy.ai
 .x.ai
 .youmind.ai
 .youmind.com

@@ -1,3 +1,5 @@
 # Generated from https://github.com/v2fly/domain-list-community/tree/master/data/category-cn-expat
 
+.analytics-sg.tiktok.com
+.analytics.tiktok.com
 .htrace.wetvinfo.com

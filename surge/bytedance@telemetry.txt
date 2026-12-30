@@ -1,5 +1,7 @@
 # Generated from https://github.com/v2fly/domain-list-community/tree/master/data/bytedance
 
+.analytics-sg.tiktok.com
+.analytics.tiktok.com
 .applogcdn.com
 .extlog.snssdk.com
 .log.zijieapi.com

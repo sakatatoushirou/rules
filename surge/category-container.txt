@@ -1,5 +1,6 @@
 # Generated from https://github.com/v2fly/domain-list-community/tree/master/data/category-container
 
+.azurecr.cn
 .azurecr.io
 .docker.io
 .ecr.aws

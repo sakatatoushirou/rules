@@ -890,7 +890,6 @@ DOMAIN-SUFFIX,ldmnq.com
 DOMAIN-SUFFIX,leagueoflegends.cn
 DOMAIN-SUFFIX,legendofzelda.cn
 DOMAIN-SUFFIX,legendofzelda.com.cn
-DOMAIN-SUFFIX,lenovo.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,licdn.cn
 DOMAIN-SUFFIX,linkedin.cn
 DOMAIN-SUFFIX,livephotos.cn

@@ -34,6 +34,7 @@
 .askubuntu.com
 .atom.io
 .atscaleconference.com
+.azurecr.cn
 .azurecr.io
 .badgen.net
 .bintray.com
@@ -406,6 +407,7 @@
 .poshtestgallery.com
 .postgresql.org
 .postman.com
+.protobuf.dev
 .pub.dev
 .putty.org
 .pwabuilder.com

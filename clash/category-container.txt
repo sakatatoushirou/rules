@@ -3,6 +3,7 @@
 # Behavior: domain
 
 payload:
+  - "+.azurecr.cn"
   - "+.azurecr.io"
   - "+.docker.io"
   - "+.ecr.aws"

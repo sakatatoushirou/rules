@@ -571,6 +571,7 @@
 .aihuishou.com
 .aiketour.com
 .aiops.com
+.aipage.cn
 .aipage.com
 .aipai.com
 .aiqicha.cn
@@ -897,6 +898,7 @@
 .baidupan.com
 .baidupcs.com
 .baidustatic.com
+.baiduyijian.com
 .baiduyuncdn.cn
 .baiduyuncdn.com
 .baiduyuncdn.net
@@ -962,6 +964,7 @@
 .bce-cdn.com
 .bce-cdn.net
 .bcebos.com
+.bcehost.com
 .bcelive.com
 .bcfmglobal.com
 .bcvbw.com
@@ -1378,6 +1381,7 @@
 .carnoc.com
 .cas.cn
 .casarte.com
+.cass.cn
 .cbern.com.cn
 .cbinews.com
 .cbjq.com
@@ -2196,6 +2200,7 @@
 .cydiabc.top
 .cyol.com
 .cyol.net
+.cysuo.com
 .cyts.com
 .cytxl.com.cn
 .cyzone.cn
@@ -2649,6 +2654,7 @@
 .eefocus.com
 .eeo.com.cn
 .eeyy.com
+.effirst.com
 .eflycloud.com
 .efunds.com.cn
 .egsea.com
@@ -5197,6 +5203,7 @@
 .nga.cn
 .ngabbs.com
 .ngacn.cc
+.ngarihealth.com
 .nia-teams.com
 .nic.xin
 .nicaifu.com
@@ -5347,6 +5354,7 @@
 .originalstatic.com
 .originalvod.com
 .osbdf.com
+.oschina.cn
 .oschina.net
 .oshwhub.com
 .oss-cn-beijing.aliyuncs.com

@@ -1,3 +1,5 @@
 # Generated from https://github.com/v2fly/domain-list-community/tree/master/data/category-telemetry
 
+host-suffix, analytics-sg.tiktok.com, proxy
+host-suffix, analytics.tiktok.com, proxy
 host-suffix, htrace.wetvinfo.com, proxy

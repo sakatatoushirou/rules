@@ -1,5 +1,6 @@
 # Generated from https://github.com/v2fly/domain-list-community/tree/master/data/category-dev
 
+.azurecr.cn
 .cdn.jetbrains.com
 .jetbrains.com.cn
 .microsoftreactor.cn

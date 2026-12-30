@@ -89,6 +89,7 @@ host-suffix, artixlinux.org, proxy
 host-suffix, askubuntu.com, proxy
 host-suffix, atom.io, proxy
 host-suffix, atscaleconference.com, proxy
+host-suffix, azurecr.cn, proxy
 host-suffix, azurecr.io, proxy
 host-suffix, badgen.net, proxy
 host-suffix, bintray.com, proxy
@@ -461,6 +462,7 @@ host-suffix, polymerproject.org, proxy
 host-suffix, poshtestgallery.com, proxy
 host-suffix, postgresql.org, proxy
 host-suffix, postman.com, proxy
+host-suffix, protobuf.dev, proxy
 host-suffix, pub.dev, proxy
 host-suffix, putty.org, proxy
 host-suffix, pwabuilder.com, proxy

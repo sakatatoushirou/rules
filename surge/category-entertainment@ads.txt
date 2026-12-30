@@ -1,8 +1,10 @@
 # Generated from https://github.com/v2fly/domain-list-community/tree/master/data/category-entertainment
 
+.ads-api.tiktok.com
 .ads-pixiv.net
+.ads-sg.tiktok.com
+.ads.tiktok.com
 .ads.youtube.com
-.analytics.tiktok.com
 .insights-collector.gog.com
 .log-upload-os.hoyoverse.com
 adeventtracker.spotify.com

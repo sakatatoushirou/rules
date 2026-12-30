@@ -203,6 +203,7 @@
 .adobetechcommdemo.com
 .adobexdplatform.com
 .adsadvisor.io
+.adsbygoogle.com
 .adsense.com
 .adsensecustomsearchads.com
 .adsenseformobileapps.com
@@ -1171,6 +1172,7 @@
 .azurecosmosdb.net
 .azurecr-test.cn
 .azurecr.cn
+.azurecr.io
 .azuredatabricks.net
 .azuredevopslaunch.com
 .azuredigitaltwin.com
@@ -3314,6 +3316,7 @@
 .google-syndication.com
 .google.ad
 .google.ae
+.google.ai
 .google.al
 .google.am
 .google.as
@@ -3536,6 +3539,7 @@
 .googlefiber.com
 .googlefiber.net
 .googlefinland.com
+.googlegroups.com
 .googlemail.com
 .googlemaps.com
 .googleoptimize-cn.com
@@ -4106,6 +4110,7 @@
 .instaplayer.net
 .instastyle.tv
 .instgram.com
+.int-azure-api.net
 .intagram.com
 .intagrm.com
 .intc.com
@@ -6904,6 +6909,7 @@
 .wifiman.com
 .windows
 .windows-int.net
+.windows-ppe.net
 .windows.com
 .windows.net
 .windows.nl

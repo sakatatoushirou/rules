@@ -15,6 +15,7 @@ host-suffix, bigmodel.cn, proxy
 host-suffix, building.fun, proxy
 host-suffix, butterfly-static.cn, proxy
 host-suffix, butterflyai.cn, proxy
+host-suffix, chat.baidu.com, proxy
 host-suffix, chatglm.cn, proxy
 host-suffix, chatterfly.cn, proxy
 host-suffix, chatterfly.tencent.com, proxy
@@ -136,6 +137,7 @@ host-suffix, xiaomimimo.com, proxy
 host-suffix, xiezuocat.com, proxy
 host-suffix, xinghuo.xfyun.cn, proxy
 host-suffix, xingyeai.com, proxy
+host-suffix, yiyan.baidu.com, proxy
 host-suffix, yoma.cn, proxy
 host-suffix, yuanbao.tencent.com, proxy
 host-suffix, yuanqi.tencent.com, proxy

@@ -12,6 +12,7 @@
 .admeld.com
 .admob-cn.com
 .admob.com
+.adsbygoogle.com
 .adsense.com
 .adsensecustomsearchads.com
 .adsenseformobileapps.com
@@ -247,6 +248,7 @@
 .google-syndication.com
 .google.ad
 .google.ae
+.google.ai
 .google.al
 .google.am
 .google.as
@@ -469,6 +471,7 @@
 .googlefiber.com
 .googlefiber.net
 .googlefinland.com
+.googlegroups.com
 .googlemail.com
 .googlemaps.com
 .googleoptimize-cn.com

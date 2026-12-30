@@ -2,8 +2,11 @@
 
 .adobestats.io
 .akstat.io
+.analytics-sg.tiktok.com
 .analytics.cloud.unity3d.com
+.analytics.tiktok.com
 .analytics.vpc.duolingo.com
+.applicationinsights.azure.com
 .applicationinsights.io
 .applicationinsights.net
 .appmetrica.yandex.com
@@ -24,7 +27,6 @@
 .data.microsoft.com
 .ffbbbdc6d3c353211fe2ba39c9f744cd.com
 .ffe390afd658c19dcbf707e0597b846d.de
-.in.applicationinsights.azure.com
 .insights-collector.gog.com
 .log-upload-os.hoyoverse.com
 .log.dzen.ru
@@ -50,7 +52,6 @@ browser-intake-datadoghq.com
 copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
 crashlyticsreports-pa.googleapis.com
-dc.applicationinsights.azure.com
 dc.services.visualstudio.com
 disney.my.sentry.io
 firebase-settings.crashlytics.com
@@ -59,7 +60,6 @@ firebaselogging.googleapis.com
 http-intake.logs.us5.datadoghq.com
 incoming-telemetry.thunderbird.net
 incoming.telemetry.mozilla.org
-live.applicationinsights.azure.com
 log.strm.yandex.ru
 marketplace-sentry.wb.ru
 mc.yandex.com
@@ -92,5 +92,7 @@ stats.dev.telega.info
 stats.rustore.ru
 stats.telega.info
 stats.vk-portal.net
+stats.wordpress.com
+stats.wp.com
 update.crashlytics.com
 web-analytics.wildberries.ru

@@ -890,7 +890,6 @@ host-suffix, ldmnq.com, direct
 host-suffix, leagueoflegends.cn, direct
 host-suffix, legendofzelda.cn, direct
 host-suffix, legendofzelda.com.cn, direct
-host-suffix, lenovo.com.cdn.cloudflare.net, direct
 host-suffix, licdn.cn, direct
 host-suffix, linkedin.cn, direct
 host-suffix, livephotos.cn, direct

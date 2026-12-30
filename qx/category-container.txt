@@ -1,5 +1,6 @@
 # Generated from https://github.com/v2fly/domain-list-community/tree/master/data/category-container
 
+host-suffix, azurecr.cn, proxy
 host-suffix, azurecr.io, proxy
 host-suffix, docker.io, proxy
 host-suffix, ecr.aws, proxy

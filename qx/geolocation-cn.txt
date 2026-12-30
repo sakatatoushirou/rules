@@ -585,6 +585,7 @@ host-suffix, aihst8.com, proxy
 host-suffix, aihuishou.com, proxy
 host-suffix, aiketour.com, proxy
 host-suffix, aiops.com, proxy
+host-suffix, aipage.cn, proxy
 host-suffix, aipage.com, proxy
 host-suffix, aipai.com, proxy
 host-suffix, aiqicha.cn, proxy
@@ -911,6 +912,7 @@ host-suffix, baidufree.com, proxy
 host-suffix, baidupan.com, proxy
 host-suffix, baidupcs.com, proxy
 host-suffix, baidustatic.com, proxy
+host-suffix, baiduyijian.com, proxy
 host-suffix, baiduyuncdn.cn, proxy
 host-suffix, baiduyuncdn.com, proxy
 host-suffix, baiduyuncdn.net, proxy
@@ -976,6 +978,7 @@ host-suffix, bce-cdn.cn, proxy
 host-suffix, bce-cdn.com, proxy
 host-suffix, bce-cdn.net, proxy
 host-suffix, bcebos.com, proxy
+host-suffix, bcehost.com, proxy
 host-suffix, bcelive.com, proxy
 host-suffix, bcfmglobal.com, proxy
 host-suffix, bcvbw.com, proxy
@@ -1392,6 +1395,7 @@ host-suffix, cardbaobao.com, proxy
 host-suffix, carnoc.com, proxy
 host-suffix, cas.cn, proxy
 host-suffix, casarte.com, proxy
+host-suffix, cass.cn, proxy
 host-suffix, cbern.com.cn, proxy
 host-suffix, cbinews.com, proxy
 host-suffix, cbjq.com, proxy
@@ -2210,6 +2214,7 @@ host-suffix, cyctapp.com, proxy
 host-suffix, cydiabc.top, proxy
 host-suffix, cyol.com, proxy
 host-suffix, cyol.net, proxy
+host-suffix, cysuo.com, proxy
 host-suffix, cyts.com, proxy
 host-suffix, cytxl.com.cn, proxy
 host-suffix, cyzone.cn, proxy
@@ -2663,6 +2668,7 @@ host-suffix, eefcdn.com, proxy
 host-suffix, eefocus.com, proxy
 host-suffix, eeo.com.cn, proxy
 host-suffix, eeyy.com, proxy
+host-suffix, effirst.com, proxy
 host-suffix, eflycloud.com, proxy
 host-suffix, efunds.com.cn, proxy
 host-suffix, egsea.com, proxy
@@ -5211,6 +5217,7 @@ host-suffix, nfpeople.com, proxy
 host-suffix, nga.cn, proxy
 host-suffix, ngabbs.com, proxy
 host-suffix, ngacn.cc, proxy
+host-suffix, ngarihealth.com, proxy
 host-suffix, nia-teams.com, proxy
 host-suffix, nic.xin, proxy
 host-suffix, nicaifu.com, proxy
@@ -5361,6 +5368,7 @@ host-suffix, originalimg.com, proxy
 host-suffix, originalstatic.com, proxy
 host-suffix, originalvod.com, proxy
 host-suffix, osbdf.com, proxy
+host-suffix, oschina.cn, proxy
 host-suffix, oschina.net, proxy
 host-suffix, oshwhub.com, proxy
 host-suffix, oss-cn-beijing.aliyuncs.com, proxy

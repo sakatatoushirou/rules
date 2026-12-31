@@ -21080,6 +21080,7 @@ host-suffix, tsumino.com, proxy
 host-suffix, tsundora.com, proxy
 host-suffix, tsuradou.noonvob.com, proxy
 host-suffix, tsyum.com, proxy
+host-suffix, tt.ru, proxy
 host-suffix, ttcdn-us.com, proxy
 host-suffix, ttlivecdn.com, proxy
 host-suffix, ttoverseaus.net, proxy

@@ -8,6 +8,8 @@
 .95588.com
 .95588.com.cn
 .abchina.com
+.abchina.com.cn
+.aibank.com
 .bank-of-china.com
 .bankcomm.cn
 .bankcomm.com
@@ -65,6 +67,7 @@
 .citibank.com.cn
 .citic
 .citic-prudential.com.cn
+.citicaibank.cn
 .citicbank.com
 .citiccapital.com
 .citiciam.com
@@ -86,6 +89,7 @@
 .cmf.ltd
 .cmfchina.com
 .cmfunds.cn
+.crbank.com.cn
 .csc108.com
 .csxbank.com
 .cup.com.cn
@@ -93,6 +97,7 @@
 .dccnet.com.cn
 .ecitic.com
 .fbank.com
+.hsbank.com.cn
 .hsbc.com.cn
 .hsbcinsurance.com.cn
 .hsbcqh.com.cn
@@ -109,10 +114,12 @@
 .icbcstandardresources.com
 .icbcstandardsecurities.com
 .joying.com
+.jsbchina.cn
 .kcbebank.com
 .kshbank.cn
 .ms-bank.cn
 .mybank.cn
+.nbcb.com.cn
 .newupbank.com
 .njcb.com.cn
 .onebank.com.cn
@@ -120,6 +127,7 @@
 .shrbank.com
 .spdb.com.cn
 .suningbank.com
+.suzhoubank.com
 .tctpwebankcdn.net
 .test-cignacmb.com
 .unionpay.com

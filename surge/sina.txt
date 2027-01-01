@@ -1,6 +1,7 @@
 # Generated from https://github.com/v2fly/domain-list-community/tree/master/data/sina
 
 .97973.com
+.hstong.com
 .krcom.cn
 .picself.cn
 .sina

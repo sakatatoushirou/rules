@@ -7,6 +7,7 @@
 .didichuxing.com
 .didiglobal.com
 .didimobility.co.jp
+.didipayment.com.cn
 .didistatic.com
 .diditaxi.com.cn
 .hongyibo.com.cn

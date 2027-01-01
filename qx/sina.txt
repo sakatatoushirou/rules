@@ -1,6 +1,7 @@
 # Generated from https://github.com/v2fly/domain-list-community/tree/master/data/sina
 
 host-suffix, 97973.com, proxy
+host-suffix, hstong.com, proxy
 host-suffix, krcom.cn, proxy
 host-suffix, picself.cn, proxy
 host-suffix, sina, proxy

@@ -1,6 +1,7 @@
 # Generated from https://github.com/v2fly/domain-list-community/tree/master/data/sina
 
 DOMAIN-SUFFIX,97973.com
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,krcom.cn
 DOMAIN-SUFFIX,picself.cn
 DOMAIN-SUFFIX,sina
